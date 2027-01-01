@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "@trivago/prettier-plugin-sort-imports": "^5.2.2",
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "@types/node": "^25.9.13",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
@@ -32,14 +32,14 @@
     "eslint-config-next": "^16.5.3",
     "eslint-config-prettier": "^10.3.0",
     "husky": "^9.1.7",
-    "lint-staged": "^15.5.2",
+    "lint-staged": "^17.7.1",
     "playwright": "^1.66.1",
     "prettier": "^3.10.3",
-    "prettier-plugin-tailwindcss": "^0.7.4",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
     "ts-node": "^10.9.2",
     "tsx": "^4.23.18",
-    "typescript": "^5.9.3"
+    "typescript": "~6.0.0"
   },
   "ignoreScripts": [
     "sharp",
