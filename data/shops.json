@@ -602,8 +602,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.0551326,
-    "lng": 141.352701,
+    "lat": 43.043406,
+    "lng": 141.3705691,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -1324,8 +1324,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.0553375,
-    "lng": 141.3542416,
+    "lat": 43.0800622,
+    "lng": 141.3632759,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -2996,8 +2996,8 @@
     "city": "江戸川区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6895439,
-    "lng": 139.8265777,
+    "lat": 35.6795665,
+    "lng": 139.86995,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -3452,8 +3452,8 @@
     "city": "葛飾区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7432853,
-    "lng": 139.8472243,
+    "lat": 35.7188586,
+    "lng": 139.8576851,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -3756,8 +3756,8 @@
     "city": "葛飾区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7432853,
-    "lng": 139.8472243,
+    "lat": 35.7679728,
+    "lng": 139.8469159,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -4725,8 +4725,8 @@
     "city": "横須賀市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.2830935,
-    "lng": 139.6757592,
+    "lat": 35.249448,
+    "lng": 139.6797981,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -5466,8 +5466,8 @@
     "city": "川崎市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.5705197,
-    "lng": 139.5386736,
+    "lat": 35.5259167,
+    "lng": 139.69586,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -5618,8 +5618,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.4436739,
-    "lng": 139.6379639,
+    "lat": 35.4688616,
+    "lng": 139.6231109,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -8050,8 +8050,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6736301,
-    "lng": 135.5316344,
+    "lat": 34.673294,
+    "lng": 135.5202801,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -8088,8 +8088,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6937249,
-    "lng": 135.5022535,
+    "lat": 34.7283322,
+    "lng": 135.5012186,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -13503,8 +13503,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.4679207,
-    "lng": 139.6230891,
+    "lat": 35.4455803,
+    "lng": 139.6313969,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -14111,8 +14111,8 @@
     "city": "目黒区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6414529,
-    "lng": 139.6980773,
+    "lat": 35.6294663,
+    "lng": 139.6865571,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -14206,8 +14206,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.011564,
-    "lng": 135.7681489,
+    "lat": 35.6761205,
+    "lng": 139.7704616,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -14909,8 +14909,8 @@
     "city": "武蔵野市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.707564,
-    "lng": 139.63512,
+    "lat": 35.7049607,
+    "lng": 139.5626634,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -16258,8 +16258,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1908194,
-    "lng": 135.5934788,
+    "lat": 35.0026517,
+    "lng": 135.7301358,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -16771,8 +16771,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6664013,
-    "lng": 135.5148761,
+    "lat": 34.6969528,
+    "lng": 135.5055102,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -16809,8 +16809,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6889934,
-    "lng": 135.4948366,
+    "lat": 34.703542,
+    "lng": 135.5028334,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -17379,8 +17379,8 @@
     "city": "渋谷区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6643483,
-    "lng": 139.7572291,
+    "lat": 35.6461133,
+    "lng": 139.7079442,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -18025,8 +18025,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6706392,
-    "lng": 139.7719892,
+    "lat": 35.6928376,
+    "lng": 139.7871528,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -19279,8 +19279,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.65808130000001,
-    "lng": 139.7515077,
+    "lat": 35.6616807,
+    "lng": 139.7227008,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -19507,8 +19507,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.65808130000001,
-    "lng": 139.7515077,
+    "lat": 35.6453508,
+    "lng": 139.7282989,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -22015,8 +22015,8 @@
     "city": "さいたま市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.8591138,
-    "lng": 139.65342,
+    "lat": 35.846089,
+    "lng": 139.6482774,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -22091,8 +22091,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1695733,
-    "lng": 136.9136204,
+    "lat": 35.1582159,
+    "lng": 136.9170699,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -22585,8 +22585,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.5226131,
-    "lng": 139.5983686,
+    "lat": 35.4543859,
+    "lng": 139.6031096,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -23288,8 +23288,8 @@
     "city": "堺市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.485921,
-    "lng": 135.4726507,
+    "lat": 34.5725664,
+    "lng": 135.4899951,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -23326,8 +23326,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6976462,
-    "lng": 135.5058784,
+    "lat": 34.6620541,
+    "lng": 135.4964063,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -24238,8 +24238,8 @@
     "city": "福岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 33.5901838,
-    "lng": 130.4016888,
+    "lat": 33.5903022,
+    "lng": 130.3892146,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -24295,8 +24295,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6773027,
-    "lng": 135.5130908,
+    "lat": 34.6771578,
+    "lng": 135.4915349,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -25644,8 +25644,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.1294677,
-    "lng": 141.3610126,
+    "lat": 43.0546418,
+    "lng": 141.3532811,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -26024,8 +26024,8 @@
     "city": "品川区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6096296,
-    "lng": 139.7298661,
+    "lat": 35.6265492,
+    "lng": 139.7246307,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -27031,8 +27031,8 @@
     "city": "福岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 33.5886455,
-    "lng": 130.4248899,
+    "lat": 33.5857084,
+    "lng": 130.4062489,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -27373,8 +27373,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.699679,
-    "lng": 135.5574304,
+    "lat": 34.6983298,
+    "lng": 135.4869353,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -29824,8 +29824,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6937249,
-    "lng": 135.5022535,
+    "lat": 34.7107366,
+    "lng": 135.4954188,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -30394,8 +30394,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.011564,
-    "lng": 135.7681489,
+    "lat": 34.9966197,
+    "lng": 135.7582671,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -30926,8 +30926,8 @@
     "city": "渋谷区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.645569,
-    "lng": 139.716025,
+    "lat": 35.6499594,
+    "lng": 139.7078682,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -31059,8 +31059,8 @@
     "city": "神戸市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6589951,
-    "lng": 135.1451677,
+    "lat": 34.68047,
+    "lng": 135.1750102,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -31078,8 +31078,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7042542,
-    "lng": 135.494773,
+    "lat": 34.665589,
+    "lng": 135.5045345,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -31781,8 +31781,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1825581,
-    "lng": 136.9532315,
+    "lat": 35.1690775,
+    "lng": 136.9199753,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -31952,8 +31952,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.698936,
-    "lng": 135.4984231,
+    "lat": 34.7040741,
+    "lng": 135.5027837,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -32066,8 +32066,8 @@
     "city": "広島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.3852894,
-    "lng": 132.4553055,
+    "lat": 34.3938072,
+    "lng": 132.4664392,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -32674,8 +32674,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.2157892,
-    "lng": 136.8875542,
+    "lat": 35.17848,
+    "lng": 136.9150772,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -32750,8 +32750,8 @@
     "city": "渋谷区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6619707,
-    "lng": 139.703795,
+    "lat": 35.6500511,
+    "lng": 139.7045006,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -32902,8 +32902,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1617121,
-    "lng": 136.9403085,
+    "lat": 35.1749955,
+    "lng": 136.9106755,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -33092,8 +33092,8 @@
     "city": "目黒区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6916016,
-    "lng": 139.7246278,
+    "lat": 35.641123,
+    "lng": 139.6962497,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -34422,8 +34422,8 @@
     "city": "神戸市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6517674,
-    "lng": 135.1284159,
+    "lat": 34.696925,
+    "lng": 135.1907411,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -35581,8 +35581,8 @@
     "city": "神戸市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6900806,
-    "lng": 135.1956311,
+    "lat": 34.7139039,
+    "lng": 135.2259642,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -36854,8 +36854,8 @@
     "city": "台東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7185858,
-    "lng": 139.7958849,
+    "lat": 35.7106725,
+    "lng": 139.7897981,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -39837,8 +39837,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0133514,
-    "lng": 135.7687191,
+    "lat": 35.0499527,
+    "lng": 135.7493205,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -40084,8 +40084,8 @@
     "city": "台東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7222888,
-    "lng": 139.7067791,
+    "lat": 35.7263746,
+    "lng": 139.7660567,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -40179,8 +40179,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.0617713,
-    "lng": 141.3544506,
+    "lat": 43.0533088,
+    "lng": 141.318626,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -41908,8 +41908,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6937249,
-    "lng": 135.5022535,
+    "lat": 34.6842191,
+    "lng": 135.4950543,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -42136,8 +42136,8 @@
     "city": "神戸市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7279076,
-    "lng": 135.2775815,
+    "lat": 34.6930304,
+    "lng": 135.1906909,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -42877,8 +42877,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.70455159999999,
-    "lng": 135.4986069,
+    "lat": 34.6914141,
+    "lng": 135.4780622,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -42972,8 +42972,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0060138,
-    "lng": 135.767405,
+    "lat": 34.9872148,
+    "lng": 135.7740974,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -43219,8 +43219,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.9874315,
-    "lng": 135.759429,
+    "lat": 35.0067586,
+    "lng": 135.7669732,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -43808,8 +43808,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6571011,
-    "lng": 139.7336426,
+    "lat": 35.6581869,
+    "lng": 139.720455,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -46354,8 +46354,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0297117,
-    "lng": 135.7436689,
+    "lat": 35.0438961,
+    "lng": 135.761568,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -48976,8 +48976,8 @@
     "city": "新宿区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6883566,
-    "lng": 139.7186815,
+    "lat": 35.7033722,
+    "lng": 139.7379262,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -51332,8 +51332,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.037516,
-    "lng": 135.7459243,
+    "lat": 35.0067528,
+    "lng": 135.7775539,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -51446,8 +51446,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.9676688,
-    "lng": 135.7310175,
+    "lat": 35.0127427,
+    "lng": 135.7648356,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -51484,8 +51484,8 @@
     "city": "神戸市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7083344,
-    "lng": 135.2306698,
+    "lat": 34.6960352,
+    "lng": 135.1944791,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -52187,8 +52187,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6670243,
-    "lng": 135.4710763,
+    "lat": 34.6745838,
+    "lng": 135.5025191,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -52225,8 +52225,8 @@
     "city": "広島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.3793418,
-    "lng": 132.4524289,
+    "lat": 34.3927204,
+    "lng": 132.4635051,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -52396,8 +52396,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0262442,
-    "lng": 135.778262,
+    "lat": 35.0223726,
+    "lng": 135.7676886,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -53878,8 +53878,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6418123,
-    "lng": 139.7217317,
+    "lat": 35.6511242,
+    "lng": 139.7237452,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -54372,8 +54372,8 @@
     "city": "神戸市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6784005,
-    "lng": 135.1689358,
+    "lat": 34.6888135,
+    "lng": 135.1836309,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -55018,8 +55018,8 @@
     "city": "新宿区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7057782,
-    "lng": 139.6227067,
+    "lat": 35.7034954,
+    "lng": 139.7371235,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -55398,8 +55398,8 @@
     "city": "千代田区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6940309,
-    "lng": 139.7537719,
+    "lat": 35.6989789,
+    "lng": 139.7436278,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -55588,8 +55588,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.65376940000001,
-    "lng": 139.7346953,
+    "lat": 35.6437985,
+    "lng": 139.7229034,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -56386,8 +56386,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.65808130000001,
-    "lng": 139.7515077,
+    "lat": 35.6654673,
+    "lng": 139.7278557,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -57564,8 +57564,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1322002,
-    "lng": 136.9038148,
+    "lat": 35.1591884,
+    "lng": 136.9116665,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -58552,8 +58552,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.18145060000001,
-    "lng": 136.9065571,
+    "lat": 35.1692829,
+    "lng": 136.9467063,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -58818,8 +58818,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1753761,
-    "lng": 136.8995595,
+    "lat": 35.1461849,
+    "lng": 136.9629422,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -59464,8 +59464,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6933984,
-    "lng": 135.4369281,
+    "lat": 34.6941213,
+    "lng": 135.4849635,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -59730,8 +59730,8 @@
     "city": "福岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 33.4995319,
-    "lng": 130.4221702,
+    "lat": 33.5842607,
+    "lng": 130.4037893,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -59920,8 +59920,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.011564,
-    "lng": 135.7681489,
+    "lat": 35.0012514,
+    "lng": 135.7585924,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -60414,8 +60414,8 @@
     "city": "芦屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7234525,
-    "lng": 135.3145566,
+    "lat": 34.7292611,
+    "lng": 135.3067839,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -60623,8 +60623,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6645717,
-    "lng": 135.5015819,
+    "lat": 34.6914306,
+    "lng": 135.5072232,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -60699,8 +60699,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0137543,
-    "lng": 135.7046042,
+    "lat": 35.0024533,
+    "lng": 135.7755215,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -61269,8 +61269,8 @@
     "city": "新宿区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6938253,
-    "lng": 139.7033559,
+    "lat": 35.7002167,
+    "lng": 139.7393474,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -61307,8 +61307,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6952289,
-    "lng": 135.4886857,
+    "lat": 34.7081774,
+    "lng": 135.5073517,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -61478,8 +61478,8 @@
     "city": "新宿区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6674667,
-    "lng": 139.7473433,
+    "lat": 35.7048225,
+    "lng": 139.7309493,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -62732,8 +62732,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6561341,
-    "lng": 139.7568394,
+    "lat": 35.6586498,
+    "lng": 139.718988,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -62808,8 +62808,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.65808130000001,
-    "lng": 139.7515077,
+    "lat": 35.659382,
+    "lng": 139.722499,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -63454,8 +63454,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.65808130000001,
-    "lng": 139.7515077,
+    "lat": 35.6443719,
+    "lng": 139.7247946,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -63511,8 +63511,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.011564,
-    "lng": 135.7681489,
+    "lat": 35.6721745,
+    "lng": 139.7700419,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -64195,8 +64195,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.011564,
-    "lng": 135.7681489,
+    "lat": 35.6703623,
+    "lng": 139.7688251,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -65449,8 +65449,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.124963,
-    "lng": 136.8738015,
+    "lat": 35.1863855,
+    "lng": 136.9299816,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -66114,8 +66114,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.4632151,
-    "lng": 139.6154568,
+    "lat": 35.4482876,
+    "lng": 139.6381284,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -67292,8 +67292,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1456277,
-    "lng": 135.576215,
+    "lat": 35.0019057,
+    "lng": 135.7741917,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -68717,8 +68717,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.171387,
-    "lng": 136.905651,
+    "lat": 35.1538114,
+    "lng": 136.8995406,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -69230,8 +69230,8 @@
     "city": "千代田区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6940309,
-    "lng": 139.7537719,
+    "lat": 35.6845024,
+    "lng": 139.7612295,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -69800,8 +69800,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6866848,
-    "lng": 139.7779984,
+    "lat": 35.6677652,
+    "lng": 139.7706334,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -70218,8 +70218,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1353724,
-    "lng": 136.9360329,
+    "lat": 35.1477755,
+    "lng": 136.8544917,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -71624,8 +71624,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6391027,
-    "lng": 139.730302,
+    "lat": 35.6717583,
+    "lng": 139.76128,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -71890,8 +71890,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6899603,
-    "lng": 139.7866611,
+    "lat": 35.6692505,
+    "lng": 139.7592458,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -72346,8 +72346,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1267512,
-    "lng": 136.9877936,
+    "lat": 35.1388799,
+    "lng": 136.944187,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -72859,8 +72859,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1259944,
-    "lng": 136.8216546,
+    "lat": 35.1689273,
+    "lng": 136.8890393,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -74151,8 +74151,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.697818,
-    "lng": 135.497035,
+    "lat": 34.6967149,
+    "lng": 135.5038544,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -74968,8 +74968,8 @@
     "city": "福岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 33.5561675,
-    "lng": 130.4282732,
+    "lat": 33.5860694,
+    "lng": 130.4125281,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -75671,8 +75671,8 @@
     "city": "福岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 33.5916097,
-    "lng": 130.3920887,
+    "lat": 33.5910722,
+    "lng": 130.3764419,
     "awardYear": 2025,
     "isCurrent": true
   },
@@ -77799,8 +77799,8 @@
     "city": "江東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6638107,
-    "lng": 139.7697568,
+    "lat": 35.6453605,
+    "lng": 139.7818386,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -78483,8 +78483,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1529749,
-    "lng": 136.9648751,
+    "lat": 35.1713394,
+    "lng": 136.9180837,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -79433,8 +79433,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7049979,
-    "lng": 135.5877235,
+    "lat": 34.7216578,
+    "lng": 135.5261873,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -79642,8 +79642,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6706392,
-    "lng": 139.7719892,
+    "lat": 35.6857037,
+    "lng": 139.78313,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -81789,8 +81789,8 @@
     "city": "中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7338013,
-    "lng": 139.7478755,
+    "lat": 35.6773072,
+    "lng": 139.7826385,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -83708,8 +83708,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.0640102,
-    "lng": 141.3507032,
+    "lat": 43.0897285,
+    "lng": 141.3442993,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -83955,8 +83955,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.0577173,
-    "lng": 141.4158295,
+    "lat": 43.060375,
+    "lng": 141.3443196,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -84012,8 +84012,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.4436739,
-    "lng": 139.6379639,
+    "lat": 35.5408129,
+    "lng": 139.5191586,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -84582,8 +84582,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.089831,
-    "lng": 141.344828,
+    "lat": 43.0489507,
+    "lng": 141.3438762,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -84620,8 +84620,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.0391368,
-    "lng": 141.4747959,
+    "lat": 43.0411529,
+    "lng": 141.3638297,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -84791,8 +84791,8 @@
     "city": "札幌市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 43.0603888,
-    "lng": 141.354928,
+    "lat": 43.0798676,
+    "lng": 141.3082489,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -86520,8 +86520,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7584211,
-    "lng": 135.5347886,
+    "lat": 34.6999697,
+    "lng": 135.5128014,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -86843,8 +86843,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.677922,
-    "lng": 135.5026012,
+    "lat": 34.6842255,
+    "lng": 135.512718,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -87166,8 +87166,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6570281,
-    "lng": 135.5554017,
+    "lat": 34.6739049,
+    "lng": 135.5046556,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -87375,8 +87375,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6162358,
-    "lng": 135.4818409,
+    "lat": 34.6770237,
+    "lng": 135.4958238,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -88857,8 +88857,8 @@
     "city": "千代田区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6940309,
-    "lng": 139.7537719,
+    "lat": 35.7008258,
+    "lng": 139.7482345,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -92771,8 +92771,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6406082,
-    "lng": 135.5045551,
+    "lat": 34.6744064,
+    "lng": 135.492991,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -93531,8 +93531,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1198875,
-    "lng": 136.9374763,
+    "lat": 35.1857385,
+    "lng": 136.9351764,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -94253,8 +94253,8 @@
     "city": "台東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6646451,
-    "lng": 139.8590519,
+    "lat": 35.7065825,
+    "lng": 139.7847964,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -95317,8 +95317,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1120191,
-    "lng": 136.8925305,
+    "lat": 35.1683218,
+    "lng": 136.9229221,
     "awardYear": 2024,
     "isCurrent": true
   },
@@ -95982,8 +95982,8 @@
     "city": "福岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 33.5529611,
-    "lng": 130.3618618,
+    "lat": 33.5916466,
+    "lng": 130.4078607,
     "awardYear": 2024,
     "isCurrent": true
   },
@@ -96476,8 +96476,8 @@
     "city": "新宿区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6921999,
-    "lng": 139.7228535,
+    "lat": 35.7058434,
+    "lng": 139.7414979,
     "awardYear": 2024,
     "isCurrent": true
   },
@@ -97217,8 +97217,8 @@
     "city": "千代田区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6940309,
-    "lng": 139.7537719,
+    "lat": 35.6845024,
+    "lng": 139.7612295,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -97654,8 +97654,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.65808130000001,
-    "lng": 139.7515077,
+    "lat": 35.6495836,
+    "lng": 139.7283406,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -98224,8 +98224,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.645014,
-    "lng": 139.7245695,
+    "lat": 35.6652461,
+    "lng": 139.7324443,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -98357,8 +98357,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.65808130000001,
-    "lng": 139.7515077,
+    "lat": 35.6702649,
+    "lng": 139.7202398,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -98433,8 +98433,8 @@
     "city": "台東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7125736,
-    "lng": 139.7802043,
+    "lat": 35.7143399,
+    "lng": 139.7921568,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -99383,8 +99383,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1761803,
-    "lng": 136.9383023,
+    "lat": 35.1669737,
+    "lng": 136.9204374,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -99554,8 +99554,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0749824,
-    "lng": 136.931141,
+    "lat": 35.1758808,
+    "lng": 136.948818,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -99801,8 +99801,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.18145060000001,
-    "lng": 136.9065571,
+    "lat": 35.1762392,
+    "lng": 136.8906105,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -101948,8 +101948,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.011564,
-    "lng": 135.7681489,
+    "lat": 35.033714,
+    "lng": 135.7799996,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -102689,8 +102689,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.3827,
-    "lng": 139.6155,
+    "lat": 35.5343729,
+    "lng": 139.5610203,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -103525,8 +103525,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6743865,
-    "lng": 135.493054,
+    "lat": 34.6831131,
+    "lng": 135.5122685,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -104798,8 +104798,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.4436739,
-    "lng": 139.6379639,
+    "lat": 35.4420549,
+    "lng": 139.6547706,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -105197,8 +105197,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1626822,
-    "lng": 136.8840986,
+    "lat": 35.1758214,
+    "lng": 136.8885036,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -111049,8 +111049,8 @@
     "city": "豊中市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7811075,
-    "lng": 135.469953,
+    "lat": 34.7628445,
+    "lng": 135.4726674,
     "awardYear": 2024,
     "isCurrent": true
   },
@@ -111505,8 +111505,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7026646,
-    "lng": 135.4918729,
+    "lat": 34.7376042,
+    "lng": 135.4979985,
     "awardYear": 2024,
     "isCurrent": true
   },
@@ -112189,8 +112189,8 @@
     "city": "港区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6760803,
-    "lng": 139.7325828,
+    "lat": 35.6612798,
+    "lng": 139.7138269,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -113082,8 +113082,8 @@
     "city": "足立区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7897324,
-    "lng": 139.8370291,
+    "lat": 35.7541356,
+    "lng": 139.8042096,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -113538,8 +113538,8 @@
     "city": "江東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6727748,
-    "lng": 139.8174521,
+    "lat": 35.6726922,
+    "lng": 139.7959723,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -115989,8 +115989,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0033243,
-    "lng": 135.7690543,
+    "lat": 35.0300999,
+    "lng": 135.7696183,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -117566,8 +117566,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.025261,
-    "lng": 135.7497001,
+    "lat": 34.9830143,
+    "lng": 135.71154,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -118535,8 +118535,8 @@
     "city": "目黒区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6176248,
-    "lng": 139.7067652,
+    "lat": 35.6470795,
+    "lng": 139.6940873,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -118611,8 +118611,8 @@
     "city": "千代田区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.673651,
-    "lng": 139.760757,
+    "lat": 35.6967601,
+    "lng": 139.7604731,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -119143,8 +119143,8 @@
     "city": "練馬区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7759841,
-    "lng": 139.6280572,
+    "lat": 35.7502769,
+    "lng": 139.6011724,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -121385,8 +121385,8 @@
     "city": "朝霞市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7889671,
-    "lng": 139.5924835,
+    "lat": 35.8191238,
+    "lng": 139.5775583,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -121404,8 +121404,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1587762,
-    "lng": 136.9043516,
+    "lat": 35.17489,
+    "lng": 136.891492,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -121461,8 +121461,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1759321,
-    "lng": 136.8951678,
+    "lat": 35.1658431,
+    "lng": 136.9502897,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -122639,8 +122639,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0481917,
-    "lng": 135.7867709,
+    "lat": 35.0160898,
+    "lng": 135.7667454,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -123019,8 +123019,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.9799756,
-    "lng": 135.7402646,
+    "lat": 35.0122731,
+    "lng": 135.7651961,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -124235,8 +124235,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.553826,
-    "lng": 139.6407408,
+    "lat": 35.4552412,
+    "lng": 139.63125,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -124425,8 +124425,8 @@
     "city": "神戸市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6900806,
-    "lng": 135.1956311,
+    "lat": 34.72268,
+    "lng": 135.2739082,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -125888,8 +125888,8 @@
     "city": "福岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 33.522314,
-    "lng": 130.488804,
+    "lat": 33.5871929,
+    "lng": 130.3939499,
     "awardYear": 2022,
     "isCurrent": true
   },
@@ -126249,8 +126249,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1004186,
-    "lng": 136.9594305,
+    "lat": 35.1679431,
+    "lng": 136.8962545,
     "awardYear": 2022,
     "isCurrent": true
   },
@@ -127218,8 +127218,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7022451,
-    "lng": 135.4921347,
+    "lat": 34.6960355,
+    "lng": 135.5030062,
     "awardYear": 2022,
     "isCurrent": true
   },
@@ -128548,8 +128548,8 @@
     "city": "台東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.7125736,
-    "lng": 139.7802043,
+    "lat": 35.7168563,
+    "lng": 139.7977783,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -128567,8 +128567,8 @@
     "city": "八王子市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.6279095,
-    "lng": 139.4060427,
+    "lat": 35.660559,
+    "lng": 139.3338296,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -129346,8 +129346,8 @@
     "city": "さいたま市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.9011702,
-    "lng": 139.6099536,
+    "lat": 35.8573795,
+    "lng": 139.6589256,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -130087,8 +130087,8 @@
     "city": "名古屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.1443144,
-    "lng": 136.9006016,
+    "lat": 35.1764299,
+    "lng": 136.9981246,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -130600,8 +130600,8 @@
     "city": "横浜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.4436739,
-    "lng": 139.6379639,
+    "lat": 35.4770696,
+    "lng": 139.631613,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -131151,8 +131151,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6937249,
-    "lng": 135.5022535,
+    "lat": 34.6867358,
+    "lng": 135.4991766,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -131474,8 +131474,8 @@
     "city": "京都市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.0369208,
-    "lng": 135.7591419,
+    "lat": 35.0083992,
+    "lng": 135.7612301,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -131588,8 +131588,8 @@
     "city": "大阪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.6684106,
-    "lng": 135.5000327,
+    "lat": 34.6895421,
+    "lng": 135.4869568,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -132861,8 +132861,8 @@
     "city": "西宮市",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 34.7376029,
-    "lng": 135.3415109,
+    "lat": 34.7522571,
+    "lng": 135.3221427,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134229,8 +134229,8 @@
     "city": "台東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
-    "lat": 35.725946,
-    "lng": 139.8048703,
+    "lat": 35.7222566,
+    "lng": 139.7806959,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134856,6 +134856,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3764252,
+    "lng": 139.1880934,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134873,6 +134875,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4880323,
+    "lng": 139.624744,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134890,6 +134894,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5099318,
+    "lng": 139.6145441,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134907,6 +134913,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5099018,
+    "lng": 139.6144275,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134924,6 +134932,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4240455,
+    "lng": 139.6016535,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134941,6 +134951,8 @@
     "city": "所沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8049422,
+    "lng": 139.4805706,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134958,6 +134970,8 @@
     "city": "川越市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9325575,
+    "lng": 139.5107343,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134975,6 +134989,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8173828,
+    "lng": 139.7000536,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -134992,6 +135008,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7948726,
+    "lng": 139.4722109,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135009,6 +135027,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8864765,
+    "lng": 139.7892533,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135026,6 +135046,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8043253,
+    "lng": 139.4396777,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135043,6 +135065,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8037363,
+    "lng": 139.7186236,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135060,6 +135084,8 @@
     "city": "北足立郡伊奈町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.972962,
+    "lng": 139.6365589,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135077,6 +135103,8 @@
     "city": "八潮市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8455649,
+    "lng": 139.8328341,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135094,6 +135122,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7852895,
+    "lng": 139.4735248,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135111,6 +135141,8 @@
     "city": "比企郡鳩山町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9706595,
+    "lng": 139.3425787,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135128,6 +135160,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8261808,
+    "lng": 139.6886909,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135145,6 +135179,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8292119,
+    "lng": 139.689816,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135162,6 +135198,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.843571,
+    "lng": 139.8020338,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135179,6 +135217,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8086826,
+    "lng": 139.4587455,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135196,6 +135236,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9072007,
+    "lng": 139.6167659,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135213,6 +135255,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.1432634,
+    "lng": 139.3882376,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135230,6 +135274,8 @@
     "city": "所沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.811651,
+    "lng": 139.5292372,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135247,6 +135293,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9794062,
+    "lng": 139.5784462,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135264,6 +135312,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9264448,
+    "lng": 139.6543028,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135281,6 +135331,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7865756,
+    "lng": 139.6100359,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135298,6 +135350,8 @@
     "city": "入間市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7960449,
+    "lng": 139.3706536,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135315,6 +135369,8 @@
     "city": "八潮市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8293578,
+    "lng": 139.8265565,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135332,6 +135388,8 @@
     "city": "さいたま市西区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9128347,
+    "lng": 139.579865,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135349,6 +135407,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8760007,
+    "lng": 139.7916316,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135366,6 +135426,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8460115,
+    "lng": 139.6494715,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135383,6 +135445,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8405722,
+    "lng": 139.792336,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135400,6 +135464,8 @@
     "city": "さいたま市緑区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8799972,
+    "lng": 139.6726668,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135417,6 +135483,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9919444,
+    "lng": 139.0841667,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135434,6 +135502,8 @@
     "city": "越谷市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.89669,
+    "lng": 139.8054386,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135451,6 +135521,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.874211,
+    "lng": 139.6320215,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135468,6 +135540,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9086568,
+    "lng": 139.3783532,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135485,6 +135559,8 @@
     "city": "北本市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.020139,
+    "lng": 139.5457213,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135502,6 +135578,8 @@
     "city": "さいたま市南区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8623643,
+    "lng": 139.6719565,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135519,6 +135597,8 @@
     "city": "所沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7910058,
+    "lng": 139.4008595,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135536,6 +135616,8 @@
     "city": "加須市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0953286,
+    "lng": 139.5816186,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135553,6 +135635,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9064748,
+    "lng": 139.6281594,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135570,6 +135654,8 @@
     "city": "入間市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7925801,
+    "lng": 139.3801156,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135587,6 +135673,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9232806,
+    "lng": 139.7779239,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135604,6 +135692,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.1184335,
+    "lng": 139.2109047,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135621,6 +135711,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9076989,
+    "lng": 139.6189931,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135638,6 +135730,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8065897,
+    "lng": 139.4524086,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135655,6 +135749,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8267221,
+    "lng": 139.8035364,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135672,6 +135768,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9699736,
+    "lng": 139.759699,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135689,6 +135787,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.850243,
+    "lng": 139.5353454,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135706,6 +135806,8 @@
     "city": "所沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8050919,
+    "lng": 139.4073831,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135723,6 +135825,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.906507,
+    "lng": 139.620649,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135740,6 +135844,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8047318,
+    "lng": 139.4569288,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135757,6 +135863,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8753061,
+    "lng": 139.7458207,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135774,6 +135882,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8430952,
+    "lng": 139.667232,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135791,6 +135901,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8341553,
+    "lng": 139.5464005,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135808,6 +135920,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8537682,
+    "lng": 139.3222404,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135825,6 +135939,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0749843,
+    "lng": 139.7076699,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135842,6 +135958,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.811139,
+    "lng": 139.673881,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135859,6 +135977,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8890803,
+    "lng": 139.4971788,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135876,6 +135996,8 @@
     "city": "さいたま市桜区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8711825,
+    "lng": 139.5987209,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135893,6 +136015,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0026221,
+    "lng": 139.3952876,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135910,6 +136034,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9066595,
+    "lng": 139.4829734,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135927,6 +136053,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0879315,
+    "lng": 139.677318,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135944,6 +136072,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0720956,
+    "lng": 139.7207585,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135961,6 +136091,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0705512,
+    "lng": 139.7235745,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135978,6 +136110,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8000175,
+    "lng": 139.6009465,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -135995,6 +136129,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9810391,
+    "lng": 139.7545579,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136012,6 +136148,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.919203,
+    "lng": 139.4828663,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136029,6 +136167,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8570558,
+    "lng": 139.6592641,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136046,6 +136186,8 @@
     "city": "川口市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8402296,
+    "lng": 139.6994601,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136063,6 +136205,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9281334,
+    "lng": 139.6688088,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136080,6 +136224,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9800835,
+    "lng": 139.3961808,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136097,6 +136243,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9567309,
+    "lng": 139.3945955,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136114,6 +136262,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.664574,
+    "lng": 139.7576239,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136131,6 +136281,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7352607,
+    "lng": 139.7517348,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136148,6 +136300,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.665861,
+    "lng": 139.857976,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136165,6 +136319,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7043828,
+    "lng": 139.6238014,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136182,6 +136338,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6887843,
+    "lng": 139.7082917,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136199,6 +136357,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.693917,
+    "lng": 139.7665085,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136216,6 +136376,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6501391,
+    "lng": 139.6868549,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136233,6 +136395,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6684679,
+    "lng": 139.8103078,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136250,6 +136414,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7081435,
+    "lng": 139.8176397,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136267,6 +136433,8 @@
     "city": "町田市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.553155,
+    "lng": 139.4384009,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136284,6 +136452,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0345547,
+    "lng": 141.4125691,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136301,6 +136471,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0740666,
+    "lng": 141.360047,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136318,6 +136490,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.037851,
+    "lng": 141.330485,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136335,6 +136509,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0895417,
+    "lng": 141.3443752,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136352,6 +136528,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0300076,
+    "lng": 141.3451565,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136369,6 +136547,8 @@
     "city": "名古屋市守山区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1931609,
+    "lng": 137.0181194,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136386,6 +136566,8 @@
     "city": "知多郡阿久比町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9568966,
+    "lng": 136.9150039,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136403,6 +136585,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1938862,
+    "lng": 136.9419583,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136420,6 +136604,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1664794,
+    "lng": 136.9200221,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136437,6 +136623,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1699585,
+    "lng": 137.0140408,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136454,6 +136642,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6647055,
+    "lng": 135.505758,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136471,6 +136661,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6741989,
+    "lng": 135.4955569,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136488,6 +136680,8 @@
     "city": "岡山市北区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6658857,
+    "lng": 133.9292863,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136505,6 +136699,8 @@
     "city": "飯塚市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.6443181,
+    "lng": 130.6834172,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136522,6 +136718,8 @@
     "city": "金沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.5578935,
+    "lng": 136.6792669,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136539,6 +136737,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5877343,
+    "lng": 130.4161275,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136556,6 +136756,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0151892,
+    "lng": 135.719076,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136573,6 +136775,8 @@
     "city": "柏市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8822046,
+    "lng": 139.9591994,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136590,6 +136794,8 @@
     "city": "つくば市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0980626,
+    "lng": 140.1061362,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136607,6 +136813,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6136082,
+    "lng": 140.1131517,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136624,6 +136832,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.797877,
+    "lng": 139.9160762,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136641,6 +136851,8 @@
     "city": "取手市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9126165,
+    "lng": 140.0469148,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136658,6 +136870,8 @@
     "city": "青森市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 40.8328346,
+    "lng": 140.6693981,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136675,6 +136889,8 @@
     "city": "高崎市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3474861,
+    "lng": 138.9562939,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136692,6 +136908,8 @@
     "city": "水戸市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3665391,
+    "lng": 140.493035,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136709,6 +136927,8 @@
     "city": "前橋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3923815,
+    "lng": 139.0709596,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136726,6 +136946,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6097395,
+    "lng": 140.1212732,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136743,6 +136965,8 @@
     "city": "小山市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3104167,
+    "lng": 139.8142483,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136760,6 +136984,8 @@
     "city": "勝浦市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1972883,
+    "lng": 140.287684,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136777,6 +137003,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9242579,
+    "lng": 139.8946237,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136794,6 +137022,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5805678,
+    "lng": 140.1287159,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136811,6 +137041,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6428499,
+    "lng": 140.1351088,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136828,6 +137060,8 @@
     "city": "弘前市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 40.6201195,
+    "lng": 140.4955988,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136845,6 +137079,8 @@
     "city": "常総市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.024931,
+    "lng": 139.981961,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136862,6 +137098,8 @@
     "city": "安中市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3144076,
+    "lng": 138.8591888,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136879,6 +137117,8 @@
     "city": "焼津市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.8498729,
+    "lng": 138.308775,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136896,6 +137136,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.606108,
+    "lng": 140.121489,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136913,6 +137155,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5971004,
+    "lng": 140.125017,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136930,6 +137174,8 @@
     "city": "盛岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 39.7294138,
+    "lng": 141.1067812,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136947,6 +137193,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8606326,
+    "lng": 139.9742503,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136964,6 +137212,8 @@
     "city": "つくば市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.2071691,
+    "lng": 140.0803463,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136981,6 +137231,8 @@
     "city": "土浦市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0613614,
+    "lng": 140.1803455,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -136998,6 +137250,8 @@
     "city": "会津若松市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 37.5066246,
+    "lng": 139.9314438,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137015,6 +137269,8 @@
     "city": "白河市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 37.1085504,
+    "lng": 140.2119613,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137032,6 +137288,8 @@
     "city": "下都賀郡壬生町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.4228816,
+    "lng": 139.7948941,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137049,6 +137307,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6091189,
+    "lng": 140.1238392,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137066,6 +137326,8 @@
     "city": "ひたちなか市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.4091699,
+    "lng": 140.5153056,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137083,6 +137345,8 @@
     "city": "松本市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.2336819,
+    "lng": 137.9648184,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137100,6 +137364,8 @@
     "city": "高崎市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3400937,
+    "lng": 139.0085472,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137117,6 +137383,8 @@
     "city": "南都留郡山中湖村",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4102658,
+    "lng": 138.888016,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137134,6 +137402,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9494901,
+    "lng": 139.8645858,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137151,6 +137421,8 @@
     "city": "柏市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8170311,
+    "lng": 139.9700087,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137168,6 +137440,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4522412,
+    "lng": 139.6289161,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137185,6 +137459,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6464612,
+    "lng": 139.7145537,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137202,6 +137478,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1738848,
+    "lng": 136.8901021,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137219,6 +137497,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6456417,
+    "lng": 139.709821,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137236,6 +137516,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6587154,
+    "lng": 139.718701,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137253,6 +137535,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7075507,
+    "lng": 139.7706092,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137270,6 +137554,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4448921,
+    "lng": 139.6451877,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137287,6 +137573,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6478913,
+    "lng": 139.6970613,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137304,6 +137592,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6476556,
+    "lng": 139.7082301,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137321,6 +137611,8 @@
     "city": "北佐久郡軽井沢町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3278499,
+    "lng": 138.6150077,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137338,6 +137630,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6690598,
+    "lng": 139.7397581,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137355,6 +137649,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6600463,
+    "lng": 139.6965149,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137372,6 +137668,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6865204,
+    "lng": 139.7836942,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137389,6 +137687,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0572301,
+    "lng": 141.3369457,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137406,6 +137706,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 38.2779469,
+    "lng": 140.8603394,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137423,6 +137725,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7020878,
+    "lng": 135.4914614,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137440,6 +137744,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.3920588,
+    "lng": 132.4655551,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137457,6 +137763,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5876457,
+    "lng": 130.4077114,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137474,6 +137782,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.590885,
+    "lng": 130.405251,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137491,6 +137801,8 @@
     "city": "鹿児島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 31.5895384,
+    "lng": 130.5548753,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137508,6 +137820,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7113752,
+    "lng": 135.5092529,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137525,6 +137839,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2171395,
+    "lng": 127.68328,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137542,6 +137858,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.3889699,
+    "lng": 132.4628604,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137559,6 +137877,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0039112,
+    "lng": 135.7581885,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137576,6 +137896,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6965166,
+    "lng": 135.5140457,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137593,6 +137915,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.699476,
+    "lng": 135.4854651,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137610,6 +137934,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6882325,
+    "lng": 135.5140416,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137627,6 +137953,8 @@
     "city": "佐賀市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.2614849,
+    "lng": 130.2973969,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137644,6 +137972,8 @@
     "city": "松江市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.464197,
+    "lng": 133.0569746,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137661,6 +137991,8 @@
     "city": "金沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.5724603,
+    "lng": 136.6652768,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137678,6 +138010,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3094515,
+    "lng": 139.4834617,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137695,6 +138029,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6952431,
+    "lng": 139.7052334,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137712,6 +138048,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6845165,
+    "lng": 135.49497,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137729,6 +138067,8 @@
     "city": "中頭郡北谷町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.3230396,
+    "lng": 127.7711582,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137746,6 +138086,8 @@
     "city": "宮古島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 24.8051964,
+    "lng": 125.2789267,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137763,6 +138105,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.218287,
+    "lng": 127.695404,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137780,6 +138124,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.172657,
+    "lng": 136.9033482,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137797,6 +138143,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6639239,
+    "lng": 139.7089333,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137814,6 +138162,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0566658,
+    "lng": 141.3543129,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137831,6 +138181,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0096003,
+    "lng": 135.7709754,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137848,6 +138200,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.634244,
+    "lng": 139.7141349,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137865,6 +138219,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1775336,
+    "lng": 136.9128617,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137882,6 +138238,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.16941,
+    "lng": 136.888078,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137899,6 +138257,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0551394,
+    "lng": 141.3538278,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137916,6 +138276,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3229327,
+    "lng": 139.5488429,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137933,6 +138295,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2146938,
+    "lng": 127.6817892,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137950,6 +138314,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6653351,
+    "lng": 139.747056,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137967,6 +138333,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0042039,
+    "lng": 135.7710409,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -137984,6 +138352,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7307434,
+    "lng": 139.7104797,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138001,6 +138371,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2192598,
+    "lng": 127.6837568,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138018,6 +138390,8 @@
     "city": "中頭郡読谷村",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.422752,
+    "lng": 127.7346824,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138035,6 +138409,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5910388,
+    "lng": 130.4124708,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138052,6 +138428,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0074,
+    "lng": 135.7700223,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138069,6 +138447,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6692682,
+    "lng": 139.7592382,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138086,6 +138466,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7012295,
+    "lng": 139.7396759,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138103,6 +138485,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.66342,
+    "lng": 139.7339034,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138120,6 +138504,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6471852,
+    "lng": 139.6952652,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138137,6 +138523,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6656056,
+    "lng": 139.7394165,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138154,6 +138542,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.782002,
+    "lng": 139.7188915,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138171,6 +138561,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7039359,
+    "lng": 139.7409884,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138188,6 +138580,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6961546,
+    "lng": 139.6985182,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138205,6 +138599,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.72274,
+    "lng": 139.8227571,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138222,6 +138618,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6709396,
+    "lng": 139.7625125,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138239,6 +138637,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6731281,
+    "lng": 139.7960739,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138256,6 +138656,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7184029,
+    "lng": 139.796784,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138273,6 +138675,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.620007,
+    "lng": 139.7078778,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138290,6 +138694,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0536196,
+    "lng": 141.3519098,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138307,6 +138713,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0533303,
+    "lng": 141.3524885,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138324,6 +138732,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7883157,
+    "lng": 139.898735,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138341,6 +138751,8 @@
     "city": "盛岡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 39.7022474,
+    "lng": 141.1443984,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138358,6 +138770,8 @@
     "city": "養老郡養老町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3134324,
+    "lng": 136.5415293,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138375,6 +138789,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1896951,
+    "lng": 136.9116929,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138392,6 +138808,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.55139,
+    "lng": 139.6737307,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138409,6 +138827,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.697362,
+    "lng": 139.9879044,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138426,6 +138846,8 @@
     "city": "岐阜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4596524,
+    "lng": 136.7692566,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138443,6 +138865,8 @@
     "city": "塩尻市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0952163,
+    "lng": 138.0081359,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138460,6 +138884,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0753006,
+    "lng": 141.3035513,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138477,6 +138903,8 @@
     "city": "静岡市葵区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9718804,
+    "lng": 138.3834304,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138494,6 +138922,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1758111,
+    "lng": 136.9112084,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138511,6 +138941,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.169796,
+    "lng": 136.9179702,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138528,6 +138960,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4396575,
+    "lng": 139.3617597,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138545,6 +138979,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.026216,
+    "lng": 141.433875,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138562,6 +138998,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0395222,
+    "lng": 141.47032,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138579,6 +139017,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1402598,
+    "lng": 136.9016909,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138596,6 +139036,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0542121,
+    "lng": 141.3532997,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138613,6 +139055,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1669232,
+    "lng": 136.8955807,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138630,6 +139074,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1700663,
+    "lng": 136.9057088,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138647,6 +139093,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5591706,
+    "lng": 139.6751353,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138664,6 +139112,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1686482,
+    "lng": 136.9210966,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138681,6 +139131,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5885189,
+    "lng": 139.6310221,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138698,6 +139150,8 @@
     "city": "飯田市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5001383,
+    "lng": 137.8587238,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138715,6 +139169,8 @@
     "city": "つくば市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0583696,
+    "lng": 140.1006371,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138732,6 +139188,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6764299,
+    "lng": 135.4957018,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138766,6 +139224,8 @@
     "city": "加古川市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.8108532,
+    "lng": 134.8181506,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138783,6 +139243,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.671818,
+    "lng": 135.5054883,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138800,6 +139262,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6945839,
+    "lng": 135.4866499,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138817,6 +139281,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6963524,
+    "lng": 135.5002754,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138834,6 +139300,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0023459,
+    "lng": 135.7701957,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138851,6 +139319,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9989497,
+    "lng": 135.7752891,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138868,6 +139338,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6883624,
+    "lng": 135.4948057,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138885,6 +139357,8 @@
     "city": "彦根市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.2560139,
+    "lng": 136.2373087,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138902,6 +139376,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7073176,
+    "lng": 135.5077292,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138919,6 +139395,8 @@
     "city": "宮崎市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 31.9136842,
+    "lng": 131.4217786,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138936,6 +139414,8 @@
     "city": "西臼杵郡高千穂町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.7151251,
+    "lng": 131.3038921,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138953,6 +139433,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6962564,
+    "lng": 135.4991624,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138970,6 +139452,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.582703,
+    "lng": 130.4221946,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -138987,6 +139471,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6942659,
+    "lng": 135.1895278,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139004,6 +139490,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6426718,
+    "lng": 139.6687459,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139021,6 +139509,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 38.2586866,
+    "lng": 140.8766396,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139038,6 +139528,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1744624,
+    "lng": 136.8826849,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139055,6 +139547,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.690562,
+    "lng": 139.7843074,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139072,6 +139566,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7995924,
+    "lng": 139.9138765,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139089,6 +139585,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6321805,
+    "lng": 139.6452511,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139106,6 +139604,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0580491,
+    "lng": 141.3566819,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139123,6 +139623,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6898626,
+    "lng": 139.79787,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139140,6 +139642,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8591753,
+    "lng": 139.655314,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139157,6 +139661,8 @@
     "city": "新潟市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 37.9090047,
+    "lng": 139.0588491,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139174,6 +139680,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.163566,
+    "lng": 136.912798,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139191,6 +139699,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1457569,
+    "lng": 136.9002901,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139208,6 +139718,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.690485,
+    "lng": 139.7725794,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139225,6 +139737,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1725075,
+    "lng": 136.9104928,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139242,6 +139756,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6356917,
+    "lng": 140.4540167,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139259,6 +139775,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.053612,
+    "lng": 141.35472,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139276,6 +139794,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6471899,
+    "lng": 139.7017788,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139293,6 +139813,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7445549,
+    "lng": 139.723694,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139310,6 +139832,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.689785,
+    "lng": 139.7064209,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139327,6 +139851,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1674847,
+    "lng": 136.8882755,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139344,6 +139870,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0537511,
+    "lng": 141.3546794,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139361,6 +139889,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.469051,
+    "lng": 139.6220525,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139378,6 +139908,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6979274,
+    "lng": 135.4976443,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139395,6 +139927,8 @@
     "city": "四万十市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.9928576,
+    "lng": 132.9317869,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139412,6 +139946,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9957254,
+    "lng": 135.7711116,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139429,6 +139965,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0059057,
+    "lng": 135.7463511,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139446,6 +139984,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5830234,
+    "lng": 130.4083219,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139463,6 +140003,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6964768,
+    "lng": 135.4987537,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139480,6 +140022,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.002584,
+    "lng": 135.7618516,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139497,6 +140041,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.59113,
+    "lng": 130.415359,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139514,6 +140060,8 @@
     "city": "富山市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.6980648,
+    "lng": 137.2117455,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139531,6 +140079,8 @@
     "city": "宮崎市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 31.9093041,
+    "lng": 131.4352018,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139548,6 +140098,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0184093,
+    "lng": 135.7700814,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139565,6 +140117,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5842663,
+    "lng": 130.395327,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139582,6 +140136,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5823557,
+    "lng": 130.4140063,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139599,6 +140155,8 @@
     "city": "金沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.5738396,
+    "lng": 136.649962,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139616,6 +140174,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0135463,
+    "lng": 135.7735541,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139633,6 +140193,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9959794,
+    "lng": 135.7718123,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139650,6 +140212,8 @@
     "city": "大分市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.2409271,
+    "lng": 131.6034854,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139667,6 +140231,8 @@
     "city": "松江市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.462811,
+    "lng": 133.058914,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139684,6 +140250,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5760313,
+    "lng": 130.4026562,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139701,6 +140269,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.578564,
+    "lng": 130.407081,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139718,6 +140288,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6643339,
+    "lng": 139.7549149,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139735,6 +140307,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6790701,
+    "lng": 139.7728993,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139752,6 +140326,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6843688,
+    "lng": 139.7842322,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139769,6 +140345,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7112629,
+    "lng": 139.6945028,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139786,6 +140364,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6950907,
+    "lng": 139.814848,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139803,6 +140383,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7175403,
+    "lng": 139.7284964,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139820,6 +140402,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7260068,
+    "lng": 139.7644396,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139837,6 +140421,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7165026,
+    "lng": 139.7392342,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139854,6 +140440,8 @@
     "city": "千歳市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 42.7867709,
+    "lng": 141.6812354,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139871,6 +140459,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.18894,
+    "lng": 136.917355,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139888,6 +140478,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1242633,
+    "lng": 136.9117297,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139905,6 +140497,8 @@
     "city": "西尾市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.8776634,
+    "lng": 137.0400259,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139922,6 +140516,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1433617,
+    "lng": 136.8927883,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139939,6 +140535,8 @@
     "city": "熱海市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.102365,
+    "lng": 139.0776969,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139956,6 +140554,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5241424,
+    "lng": 139.6992657,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139973,6 +140573,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9966192,
+    "lng": 139.0826712,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -139990,6 +140592,8 @@
     "city": "上田市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.4001622,
+    "lng": 138.2541929,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140007,6 +140611,8 @@
     "city": "香取市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8838026,
+    "lng": 140.5251328,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140024,6 +140630,8 @@
     "city": "長野市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.6432342,
+    "lng": 138.1880146,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140041,6 +140649,8 @@
     "city": "廿日市市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.2950742,
+    "lng": 132.3201681,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140058,6 +140668,8 @@
     "city": "橿原市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.5118855,
+    "lng": 135.7915903,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140075,6 +140687,8 @@
     "city": "福井市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0614216,
+    "lng": 136.2228004,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140092,6 +140706,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0030402,
+    "lng": 135.7769462,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140109,6 +140725,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0023284,
+    "lng": 135.7742848,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140126,6 +140744,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6707934,
+    "lng": 139.7639194,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140143,6 +140763,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6438568,
+    "lng": 139.7228749,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140160,6 +140782,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6418993,
+    "lng": 139.7118894,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140177,6 +140801,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6584638,
+    "lng": 139.7022621,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140194,6 +140820,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6857929,
+    "lng": 139.7737872,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140211,6 +140839,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.733332,
+    "lng": 139.7273152,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140228,6 +140858,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6949147,
+    "lng": 139.7627634,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140245,6 +140877,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6598231,
+    "lng": 139.6998679,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140262,6 +140896,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6845001,
+    "lng": 139.7612211,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140279,6 +140915,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6818994,
+    "lng": 139.7777509,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140296,6 +140934,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6738095,
+    "lng": 139.7124286,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140313,6 +140953,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6580891,
+    "lng": 139.7236063,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140330,6 +140972,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6559927,
+    "lng": 139.7358911,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140347,6 +140991,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6061213,
+    "lng": 139.666267,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140364,6 +141010,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7037081,
+    "lng": 139.7347442,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140381,6 +141029,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7065291,
+    "lng": 139.791061,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140398,6 +141048,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1702467,
+    "lng": 136.8829448,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140415,6 +141067,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3179273,
+    "lng": 139.5496001,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140432,6 +141086,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3184644,
+    "lng": 139.5498056,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140449,6 +141105,8 @@
     "city": "熱海市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1020396,
+    "lng": 139.077351,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140466,6 +141124,8 @@
     "city": "日光市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.7480789,
+    "lng": 139.6191933,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140483,6 +141143,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4403205,
+    "lng": 139.6268632,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140500,6 +141162,8 @@
     "city": "弘前市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 40.6075242,
+    "lng": 140.4799644,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140517,6 +141181,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.486941,
+    "lng": 139.6222256,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140534,6 +141200,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4509902,
+    "lng": 139.6358895,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140551,6 +141219,8 @@
     "city": "木更津市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4643731,
+    "lng": 139.8741078,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140568,6 +141238,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1708691,
+    "lng": 136.8827981,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140585,6 +141257,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.000135,
+    "lng": 135.769161,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140602,6 +141276,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7210778,
+    "lng": 135.2499967,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140619,6 +141295,8 @@
     "city": "松山市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.8425274,
+    "lng": 132.7704166,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140636,6 +141314,8 @@
     "city": "松山市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.8381413,
+    "lng": 132.769945,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140653,6 +141333,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6872899,
+    "lng": 135.4943128,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140670,6 +141352,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.999724,
+    "lng": 135.7625224,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140687,6 +141371,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9891274,
+    "lng": 135.7337758,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140704,6 +141390,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6761561,
+    "lng": 135.4945232,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140721,6 +141409,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7033275,
+    "lng": 135.4963926,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140738,6 +141428,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9177882,
+    "lng": 135.1829203,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140755,6 +141447,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0087456,
+    "lng": 135.7634099,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140772,6 +141466,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6862905,
+    "lng": 135.5123643,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140789,6 +141485,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6906025,
+    "lng": 135.4838954,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140806,6 +141504,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6877831,
+    "lng": 135.1840928,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140823,6 +141523,8 @@
     "city": "北佐久郡軽井沢町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3448466,
+    "lng": 138.6352029,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140840,6 +141542,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2154368,
+    "lng": 127.6850578,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140857,6 +141561,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6625704,
+    "lng": 139.7465195,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140874,6 +141580,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5802362,
+    "lng": 139.6628293,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140891,6 +141599,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.67918,
+    "lng": 139.69189,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140908,6 +141618,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3620725,
+    "lng": 139.2282246,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140925,6 +141637,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6957866,
+    "lng": 135.1874254,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140942,6 +141656,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6745276,
+    "lng": 139.6802926,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140959,6 +141675,8 @@
     "city": "別府市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.2791198,
+    "lng": 131.5045113,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140976,6 +141694,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.2319186,
+    "lng": 139.102463,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -140993,6 +141713,8 @@
     "city": "千歳市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 42.786907,
+    "lng": 141.6813265,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141010,6 +141732,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6743802,
+    "lng": 139.763653,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141027,6 +141751,8 @@
     "city": "岡崎市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9824615,
+    "lng": 137.1726002,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141044,6 +141770,8 @@
     "city": "伊東市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9718424,
+    "lng": 139.0970609,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141061,6 +141789,8 @@
     "city": "静岡市駿河区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9570828,
+    "lng": 138.3816544,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141078,6 +141808,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8936806,
+    "lng": 140.4841924,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141095,6 +141827,8 @@
     "city": "諫早市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.8462349,
+    "lng": 130.0542492,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141112,6 +141846,8 @@
     "city": "奈良市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6817814,
+    "lng": 135.83424,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141129,6 +141865,8 @@
     "city": "熊本市南区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.7380472,
+    "lng": 130.6807248,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141146,6 +141884,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6993519,
+    "lng": 135.5127258,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141163,6 +141903,8 @@
     "city": "秋田市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 39.7161681,
+    "lng": 140.1171527,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141180,6 +141922,8 @@
     "city": "岐阜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4619818,
+    "lng": 136.7610219,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141197,6 +141941,8 @@
     "city": "浜松市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7197915,
+    "lng": 137.7573589,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141214,6 +141960,8 @@
     "city": "諏訪市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0457184,
+    "lng": 138.1139422,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141231,6 +141979,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1810891,
+    "lng": 136.9091234,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141248,6 +141998,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5779393,
+    "lng": 130.3990706,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141265,6 +142017,8 @@
     "city": "浜松市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.704122,
+    "lng": 137.7300907,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141282,6 +142036,8 @@
     "city": "高知市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.505649,
+    "lng": 133.505261,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141299,6 +142055,8 @@
     "city": "かすみがうら市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.1164342,
+    "lng": 140.3585701,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141316,6 +142074,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6816481,
+    "lng": 139.7712793,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141333,6 +142093,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7182813,
+    "lng": 139.7654088,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141350,6 +142112,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6616595,
+    "lng": 139.7407669,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141367,6 +142131,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.720585,
+    "lng": 139.7642178,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141384,6 +142150,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.691574,
+    "lng": 139.7046466,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141401,6 +142169,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6592259,
+    "lng": 139.7007032,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141418,6 +142188,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6817543,
+    "lng": 139.7787914,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141435,6 +142207,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6697825,
+    "lng": 139.6895706,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141452,6 +142226,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6737744,
+    "lng": 139.805345,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141469,6 +142245,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7087171,
+    "lng": 139.802394,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141486,6 +142264,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6835907,
+    "lng": 139.6959208,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141503,6 +142283,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7002259,
+    "lng": 139.7393865,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141520,6 +142302,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6645406,
+    "lng": 139.7110558,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141537,6 +142321,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.722277,
+    "lng": 139.7710603,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141554,6 +142340,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6591751,
+    "lng": 139.6826129,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141571,6 +142359,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6744744,
+    "lng": 139.7630037,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141588,6 +142378,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7911149,
+    "lng": 139.6580372,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141605,6 +142397,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6288008,
+    "lng": 139.7252108,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141622,6 +142416,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6627929,
+    "lng": 139.7094759,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141639,6 +142435,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6843058,
+    "lng": 139.7895488,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141656,6 +142454,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3191779,
+    "lng": 139.5532711,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141673,6 +142473,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1406433,
+    "lng": 136.9260687,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141690,6 +142492,8 @@
     "city": "海老名市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4309334,
+    "lng": 139.4017163,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141707,6 +142511,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4658994,
+    "lng": 139.6214169,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141724,6 +142530,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4662828,
+    "lng": 139.621902,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141741,6 +142549,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5069178,
+    "lng": 139.6780263,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141758,6 +142568,8 @@
     "city": "横浜市青葉区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5838638,
+    "lng": 139.5364184,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141775,6 +142587,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4405419,
+    "lng": 139.6509915,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141792,6 +142606,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4659299,
+    "lng": 139.6214275,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141809,6 +142625,8 @@
     "city": "駿東郡長泉町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1385163,
+    "lng": 138.889937,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141826,6 +142644,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5898843,
+    "lng": 130.4125482,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141843,6 +142663,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6908742,
+    "lng": 135.5068545,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141860,6 +142682,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7039853,
+    "lng": 135.4945677,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141877,6 +142701,8 @@
     "city": "丹波篠山市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0767937,
+    "lng": 135.2139854,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141894,6 +142720,8 @@
     "city": "三重郡菰野町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0122974,
+    "lng": 136.4812619,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141911,6 +142739,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5780931,
+    "lng": 130.381447,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141928,6 +142758,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5906565,
+    "lng": 130.3754645,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141945,6 +142777,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.6370495,
+    "lng": 130.4392172,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141962,6 +142796,8 @@
     "city": "倉敷市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.5975153,
+    "lng": 133.7705635,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141979,6 +142815,8 @@
     "city": "尾道市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.4063963,
+    "lng": 133.1973641,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -141996,6 +142834,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5874397,
+    "lng": 130.4193439,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142013,6 +142853,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6728256,
+    "lng": 135.5170282,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142030,6 +142872,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.685277,
+    "lng": 135.496231,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142047,6 +142891,8 @@
     "city": "別府市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.2745879,
+    "lng": 131.504148,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142064,6 +142910,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5916517,
+    "lng": 130.4040419,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142081,6 +142929,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0073968,
+    "lng": 135.7584218,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142098,6 +142948,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6927259,
+    "lng": 135.5157141,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142115,6 +142967,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6307614,
+    "lng": 135.0518661,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142132,6 +142986,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6921956,
+    "lng": 135.1918752,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142149,6 +143005,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5898669,
+    "lng": 130.4209849,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142166,6 +143024,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7034894,
+    "lng": 135.5112648,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142183,6 +143043,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6574072,
+    "lng": 135.1726223,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142200,6 +143062,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6606705,
+    "lng": 139.7063119,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142217,6 +143081,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7001468,
+    "lng": 139.6474496,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142234,6 +143100,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7100282,
+    "lng": 139.7758596,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142251,6 +143119,8 @@
     "city": "伊東市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9716717,
+    "lng": 139.0950108,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142268,6 +143138,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6855876,
+    "lng": 139.7731164,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142285,6 +143157,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6955994,
+    "lng": 139.7596855,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142302,6 +143176,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7111928,
+    "lng": 139.7535221,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142319,6 +143195,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6661104,
+    "lng": 139.7596,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142336,6 +143214,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6879057,
+    "lng": 139.798615,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142353,6 +143233,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6149988,
+    "lng": 135.619448,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142370,6 +143252,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7056649,
+    "lng": 139.7726545,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142387,6 +143271,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7121675,
+    "lng": 139.7945553,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142404,6 +143290,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1776552,
+    "lng": 136.9144206,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142421,6 +143309,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6916735,
+    "lng": 139.7067544,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142438,6 +143328,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.701486,
+    "lng": 139.7458745,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142455,6 +143347,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6337935,
+    "lng": 139.7176304,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142472,6 +143366,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6483508,
+    "lng": 139.6686228,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142489,6 +143385,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6895285,
+    "lng": 139.697141,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142506,6 +143404,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6744938,
+    "lng": 139.7112301,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142523,6 +143423,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.646861,
+    "lng": 139.6285748,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142540,6 +143442,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6982114,
+    "lng": 139.6961032,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142557,6 +143461,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.681946,
+    "lng": 139.7725024,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142574,6 +143480,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6840642,
+    "lng": 139.7667069,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142591,6 +143499,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6807601,
+    "lng": 135.4885824,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142608,6 +143518,8 @@
     "city": "佐賀市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.2549868,
+    "lng": 130.2990042,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142625,6 +143537,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2106737,
+    "lng": 127.6841612,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142642,6 +143556,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7025787,
+    "lng": 135.4841981,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142659,6 +143575,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9984899,
+    "lng": 135.7294422,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142676,6 +143594,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6773168,
+    "lng": 135.5054663,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142693,6 +143613,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6809118,
+    "lng": 135.5073744,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142710,6 +143632,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7073684,
+    "lng": 135.5065461,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142727,6 +143651,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6729644,
+    "lng": 135.5060081,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142744,6 +143670,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0647332,
+    "lng": 141.35162,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142761,6 +143689,8 @@
     "city": "千歳市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 42.8304645,
+    "lng": 141.648232,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142778,6 +143708,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.157616,
+    "lng": 136.90021,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142795,6 +143727,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4577852,
+    "lng": 139.622953,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142812,6 +143746,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0591185,
+    "lng": 141.3546883,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142829,6 +143765,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0621886,
+    "lng": 141.3511724,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142846,6 +143784,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0582237,
+    "lng": 141.3568988,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142863,6 +143803,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1460619,
+    "lng": 136.9048989,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142880,6 +143822,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.526357,
+    "lng": 139.6966474,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142897,6 +143841,8 @@
     "city": "富良野市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.3429869,
+    "lng": 142.3825976,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142914,6 +143860,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.444149,
+    "lng": 139.6263519,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142931,6 +143879,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6605815,
+    "lng": 139.7019968,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142948,6 +143898,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6779054,
+    "lng": 139.6775984,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142965,6 +143917,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6998841,
+    "lng": 139.7473129,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142982,6 +143936,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.656977,
+    "lng": 139.7039981,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -142999,6 +143955,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7058495,
+    "lng": 139.6824089,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143016,6 +143974,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.650423,
+    "lng": 139.7071625,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143033,6 +143993,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6507798,
+    "lng": 139.7219273,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143050,6 +144012,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.649223,
+    "lng": 139.7075776,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143067,6 +144031,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6922197,
+    "lng": 139.7660551,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143084,6 +144050,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7155057,
+    "lng": 139.7935186,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143101,6 +144069,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6597526,
+    "lng": 139.7079907,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143118,6 +144088,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7107071,
+    "lng": 139.7123953,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143135,6 +144107,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6465463,
+    "lng": 139.698199,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143152,6 +144126,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6290568,
+    "lng": 139.7161598,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143169,6 +144145,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.705657,
+    "lng": 139.6361,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143186,6 +144164,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6713815,
+    "lng": 139.6904372,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143203,6 +144183,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6541113,
+    "lng": 139.7020817,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143220,6 +144202,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6624604,
+    "lng": 139.7290453,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143237,6 +144221,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6802414,
+    "lng": 139.7059015,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143254,6 +144240,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6710395,
+    "lng": 139.6839528,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143271,6 +144259,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6490226,
+    "lng": 139.7205141,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143288,6 +144278,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7041942,
+    "lng": 139.7323017,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143305,6 +144297,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6676211,
+    "lng": 139.7177461,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143322,6 +144316,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6680819,
+    "lng": 139.7390505,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143339,6 +144335,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6710943,
+    "lng": 139.7614444,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143356,6 +144354,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6908646,
+    "lng": 139.7698704,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143373,6 +144373,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7010049,
+    "lng": 139.732899,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143390,6 +144392,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6965485,
+    "lng": 139.7569963,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143407,6 +144411,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6899138,
+    "lng": 139.7105525,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143424,6 +144430,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6624687,
+    "lng": 139.7290534,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143441,6 +144449,8 @@
     "city": "川崎市宮前区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5908499,
+    "lng": 139.5499116,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143458,6 +144468,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1749717,
+    "lng": 136.9189012,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143475,6 +144487,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1771153,
+    "lng": 136.8824461,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143492,6 +144506,8 @@
     "city": "那須塩原市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.9662304,
+    "lng": 140.0311371,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143509,6 +144525,8 @@
     "city": "高崎市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3281204,
+    "lng": 139.0295078,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143526,6 +144544,8 @@
     "city": "西尾市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.8635545,
+    "lng": 137.0266418,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143543,6 +144563,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6986817,
+    "lng": 139.9872033,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143560,6 +144582,8 @@
     "city": "北佐久郡軽井沢町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3476417,
+    "lng": 138.5567312,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143577,6 +144601,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3166464,
+    "lng": 139.5509741,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143594,6 +144620,8 @@
     "city": "静岡市葵区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.976546,
+    "lng": 138.3926364,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143611,6 +144639,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1273856,
+    "lng": 136.9105177,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143628,6 +144658,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1682897,
+    "lng": 136.9411267,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143645,6 +144677,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5280126,
+    "lng": 139.7011359,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143662,6 +144696,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1668812,
+    "lng": 136.9033964,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143679,6 +144715,8 @@
     "city": "上田市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.396316,
+    "lng": 138.2473812,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143696,6 +144734,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1725888,
+    "lng": 136.9101522,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143713,6 +144753,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1684399,
+    "lng": 136.9362565,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143730,6 +144772,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1461907,
+    "lng": 136.9627182,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143747,6 +144791,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4418366,
+    "lng": 139.627653,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143764,6 +144810,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1704621,
+    "lng": 136.9061281,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143781,6 +144829,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1675273,
+    "lng": 136.9448706,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143798,6 +144848,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.2955926,
+    "lng": 140.3800518,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143815,6 +144867,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1714074,
+    "lng": 136.9362349,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143832,6 +144886,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5721757,
+    "lng": 139.6558707,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143849,6 +144905,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1669549,
+    "lng": 136.914503,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143866,6 +144924,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.862418,
+    "lng": 139.9675452,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143883,6 +144943,8 @@
     "city": "幸手市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0887557,
+    "lng": 139.7105327,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143900,6 +144962,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.170677,
+    "lng": 136.8900883,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143917,6 +144981,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3358823,
+    "lng": 139.487984,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143934,6 +145000,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4524371,
+    "lng": 139.6308648,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143951,6 +145019,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3088383,
+    "lng": 139.4857525,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143968,6 +145038,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0465987,
+    "lng": 141.3570271,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -143985,6 +145057,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0538156,
+    "lng": 141.3551888,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144002,6 +145076,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6656114,
+    "lng": 139.7696888,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144019,6 +145095,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5616128,
+    "lng": 139.723181,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144036,6 +145114,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6897693,
+    "lng": 139.7130288,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144053,6 +145133,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0536366,
+    "lng": 139.25593,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144070,6 +145152,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5428985,
+    "lng": 130.4599911,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144087,6 +145171,8 @@
     "city": "多治見市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3411109,
+    "lng": 137.1296388,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144104,6 +145190,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6931512,
+    "lng": 139.7813933,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144121,6 +145209,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6783533,
+    "lng": 139.9093122,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144138,6 +145228,8 @@
     "city": "島原市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.7929471,
+    "lng": 130.3557798,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144155,6 +145247,8 @@
     "city": "福岡市東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.6634137,
+    "lng": 130.3140575,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144172,6 +145266,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7345784,
+    "lng": 135.1608558,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144189,6 +145285,8 @@
     "city": "函館市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 41.772308,
+    "lng": 140.726557,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144206,6 +145304,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6179434,
+    "lng": 139.7434806,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144223,6 +145323,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9862028,
+    "lng": 135.7584605,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144240,6 +145342,8 @@
     "city": "鹿児島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 31.5811056,
+    "lng": 130.5429296,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144257,6 +145361,8 @@
     "city": "鹿児島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 31.5899689,
+    "lng": 130.5531978,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144274,6 +145380,8 @@
     "city": "匝瑳市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7079191,
+    "lng": 140.5438159,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144291,6 +145399,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.015194,
+    "lng": 135.763443,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144308,6 +145418,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8803843,
+    "lng": 139.6152189,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144325,6 +145437,8 @@
     "city": "宇和島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.2267467,
+    "lng": 132.5669198,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144342,6 +145456,8 @@
     "city": "新潟市江南区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 37.8754182,
+    "lng": 139.1167415,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144359,6 +145475,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6983927,
+    "lng": 135.1903915,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144376,6 +145494,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1696795,
+    "lng": 136.8803048,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144393,6 +145513,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.5791492,
+    "lng": 135.4774138,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144410,6 +145532,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6647788,
+    "lng": 139.6930184,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144427,6 +145551,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5901896,
+    "lng": 130.3814694,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144444,6 +145570,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5864386,
+    "lng": 130.3906274,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144461,6 +145589,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5565411,
+    "lng": 130.4270556,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144478,6 +145608,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.583859,
+    "lng": 130.3878853,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144495,6 +145627,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5691997,
+    "lng": 130.4156355,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144512,6 +145646,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2168564,
+    "lng": 127.6830729,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144529,6 +145665,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6692687,
+    "lng": 135.498404,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144546,6 +145684,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6709697,
+    "lng": 135.5048234,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144563,6 +145703,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6606693,
+    "lng": 135.5409038,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144580,6 +145722,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5957575,
+    "lng": 130.4140612,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144597,6 +145741,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6925689,
+    "lng": 135.1906815,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144614,6 +145760,8 @@
     "city": "中頭郡北谷町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.3071068,
+    "lng": 127.7608,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144631,6 +145779,8 @@
     "city": "別府市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.2775801,
+    "lng": 131.5039645,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144648,6 +145798,8 @@
     "city": "金沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.5650479,
+    "lng": 136.6489236,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144665,6 +145817,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.3659556,
+    "lng": 132.365616,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144682,6 +145836,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2203184,
+    "lng": 127.6729901,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144699,6 +145855,8 @@
     "city": "熊本市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.7881268,
+    "lng": 130.7425717,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144716,6 +145874,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6716993,
+    "lng": 135.4950169,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144733,6 +145893,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6431059,
+    "lng": 135.5238535,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144750,6 +145912,8 @@
     "city": "熊本市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.801234,
+    "lng": 130.707769,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144767,6 +145931,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0047851,
+    "lng": 135.7711734,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144784,6 +145950,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6893413,
+    "lng": 135.5057127,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144801,6 +145969,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6982661,
+    "lng": 135.5067993,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144818,6 +145988,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7353992,
+    "lng": 135.3976518,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144835,6 +146007,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6662567,
+    "lng": 135.531843,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144852,6 +146026,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0029634,
+    "lng": 135.773287,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144869,6 +146045,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6675264,
+    "lng": 135.5182647,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144886,6 +146064,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7028431,
+    "lng": 135.5040803,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144903,6 +146083,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7660466,
+    "lng": 135.3593685,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144920,6 +146102,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.69812,
+    "lng": 135.5066704,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144937,6 +146121,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6831131,
+    "lng": 135.5122685,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144954,6 +146140,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6958425,
+    "lng": 135.4840706,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144971,6 +146159,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6961387,
+    "lng": 135.1900461,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -144988,6 +146178,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.677864,
+    "lng": 135.49764,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145005,6 +146197,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.693162,
+    "lng": 135.1919204,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145022,6 +146216,8 @@
     "city": "宜野湾市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2624764,
+    "lng": 127.7610671,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145039,6 +146235,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.005784,
+    "lng": 135.7690175,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145056,6 +146254,8 @@
     "city": "熊本市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.7986286,
+    "lng": 130.7072123,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145073,6 +146273,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0445024,
+    "lng": 135.7485648,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145090,6 +146292,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3140819,
+    "lng": 139.5397289,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145107,6 +146311,8 @@
     "city": "前橋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3903511,
+    "lng": 139.0740808,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145124,6 +146330,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6483778,
+    "lng": 139.7464105,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145141,6 +146349,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6207549,
+    "lng": 135.5161326,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145158,6 +146368,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6623224,
+    "lng": 139.7439214,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145175,6 +146387,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7007514,
+    "lng": 139.7409966,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145192,6 +146406,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1767776,
+    "lng": 136.9214474,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145209,6 +146425,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3219589,
+    "lng": 139.5487649,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145226,6 +146444,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6954236,
+    "lng": 139.8171863,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145243,6 +146463,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6707875,
+    "lng": 139.7635721,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145260,6 +146482,8 @@
     "city": "北佐久郡軽井沢町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.2996496,
+    "lng": 138.619928,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145277,6 +146501,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.659794,
+    "lng": 139.7205989,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145294,6 +146520,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4565785,
+    "lng": 139.6420827,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145311,6 +146539,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7517234,
+    "lng": 135.3224813,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145328,6 +146558,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.574495,
+    "lng": 130.4025472,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145345,6 +146577,8 @@
     "city": "国頭郡本部町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.6996781,
+    "lng": 127.8800103,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145362,6 +146596,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7101867,
+    "lng": 139.7339994,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145379,6 +146615,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6745681,
+    "lng": 139.7817187,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145396,6 +146634,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6699801,
+    "lng": 139.7610208,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145413,6 +146653,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6936241,
+    "lng": 139.805827,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145430,6 +146672,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.669121,
+    "lng": 139.6808054,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145447,6 +146691,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6512434,
+    "lng": 139.6903876,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145464,6 +146710,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.665264,
+    "lng": 139.7324772,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145481,6 +146729,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6666536,
+    "lng": 139.724852,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145498,6 +146748,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6630994,
+    "lng": 139.7366062,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145515,6 +146767,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6570029,
+    "lng": 139.7232844,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145532,6 +146786,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.715622,
+    "lng": 139.8002601,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145549,6 +146805,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6728532,
+    "lng": 139.7770862,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145566,6 +146824,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6618166,
+    "lng": 139.7355047,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145583,6 +146843,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6624079,
+    "lng": 139.7264818,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145600,6 +146862,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6609373,
+    "lng": 139.7220051,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145617,6 +146881,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6708779,
+    "lng": 139.7737045,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145634,6 +146900,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6447512,
+    "lng": 139.7232269,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145651,6 +146919,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6694897,
+    "lng": 139.6818156,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145668,6 +146938,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7057098,
+    "lng": 139.5774826,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145685,6 +146957,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7638612,
+    "lng": 139.8459964,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145702,6 +146976,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6967778,
+    "lng": 139.8049797,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145719,6 +146995,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7479681,
+    "lng": 139.716888,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145736,6 +147014,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7296437,
+    "lng": 139.7286377,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145753,6 +147033,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6717958,
+    "lng": 135.4939472,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145770,6 +147052,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6246027,
+    "lng": 135.5262761,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145787,6 +147071,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6980719,
+    "lng": 135.4969971,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145804,6 +147090,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6977231,
+    "lng": 135.496139,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145821,6 +147109,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6957643,
+    "lng": 135.4969168,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145838,6 +147128,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7197834,
+    "lng": 135.2743459,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145855,6 +147147,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5721683,
+    "lng": 130.2455264,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145872,6 +147166,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7006549,
+    "lng": 135.4874428,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145889,6 +147185,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.3920102,
+    "lng": 132.4661574,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145906,6 +147204,8 @@
     "city": "うきは市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.342908,
+    "lng": 130.7551993,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145923,6 +147223,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.691853,
+    "lng": 135.189353,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145940,6 +147242,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.581922,
+    "lng": 130.3974775,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145957,6 +147261,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6929173,
+    "lng": 135.4839682,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145974,6 +147280,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7010733,
+    "lng": 135.4979023,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -145991,6 +147299,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.745057,
+    "lng": 135.416071,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146008,6 +147318,8 @@
     "city": "呉市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.2523189,
+    "lng": 132.5648527,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146025,6 +147337,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7152896,
+    "lng": 135.2403481,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146042,6 +147356,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6967714,
+    "lng": 135.5050408,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146059,6 +147375,8 @@
     "city": "熊本市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.8065211,
+    "lng": 130.711583,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146076,6 +147394,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6911491,
+    "lng": 135.5002526,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146093,6 +147413,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7035548,
+    "lng": 135.4846872,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146110,6 +147432,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6957618,
+    "lng": 135.5151833,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146127,6 +147451,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.3978752,
+    "lng": 132.4828045,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146144,6 +147470,8 @@
     "city": "松山市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.8200572,
+    "lng": 132.7716912,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146161,6 +147489,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6651176,
+    "lng": 135.2138731,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146178,6 +147508,8 @@
     "city": "綾部市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3564015,
+    "lng": 135.4141477,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146195,6 +147527,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6832231,
+    "lng": 135.489939,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146212,6 +147546,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9863803,
+    "lng": 135.7699628,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146229,6 +147565,8 @@
     "city": "芦屋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7105228,
+    "lng": 135.3214268,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146246,6 +147584,8 @@
     "city": "金沢市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.5491175,
+    "lng": 136.6088806,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146263,6 +147603,8 @@
     "city": "近江八幡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1262188,
+    "lng": 136.0977676,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146297,6 +147639,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6943808,
+    "lng": 135.5057595,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146314,6 +147658,8 @@
     "city": "熊本市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 32.7983445,
+    "lng": 130.6993226,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146331,6 +147677,8 @@
     "city": "唐津市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.4513724,
+    "lng": 129.9646096,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146348,6 +147696,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7798544,
+    "lng": 135.4654453,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146365,6 +147715,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6857667,
+    "lng": 135.1804267,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146382,6 +147734,8 @@
     "city": "臼杵市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.1233264,
+    "lng": 131.7799729,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146399,6 +147753,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6966908,
+    "lng": 135.1865046,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146416,6 +147772,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7063527,
+    "lng": 135.5059564,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146433,6 +147791,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.149361,
+    "lng": 136.941484,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146450,6 +147810,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.2968975,
+    "lng": 139.5768342,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146467,6 +147829,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8591464,
+    "lng": 139.9748086,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146484,6 +147848,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1745365,
+    "lng": 136.9203045,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146501,6 +147867,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4570301,
+    "lng": 139.6352106,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146518,6 +147886,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4661891,
+    "lng": 139.502927,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146535,6 +147905,8 @@
     "city": "伊那市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8392785,
+    "lng": 137.9601539,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146552,6 +147924,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.0749055,
+    "lng": 136.946807,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146569,6 +147943,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1687382,
+    "lng": 136.891999,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146586,6 +147962,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8597894,
+    "lng": 139.6571939,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146603,6 +147981,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1761783,
+    "lng": 136.9175058,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146620,6 +148000,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1757081,
+    "lng": 136.892724,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146637,6 +148019,8 @@
     "city": "紫波郡紫波町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 39.5445108,
+    "lng": 141.1636815,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146654,6 +148038,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0628526,
+    "lng": 141.3518439,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146671,6 +148057,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4421826,
+    "lng": 139.6457878,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146688,6 +148076,8 @@
     "city": "甲府市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6622523,
+    "lng": 138.5633,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146705,6 +148095,8 @@
     "city": "秋田市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 39.7162016,
+    "lng": 140.1165884,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146722,6 +148114,8 @@
     "city": "浜松市中央区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7073865,
+    "lng": 137.734817,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146739,6 +148133,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.126045,
+    "lng": 136.8798913,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146756,6 +148152,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1685893,
+    "lng": 136.9095615,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146773,6 +148171,8 @@
     "city": "岡崎市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.961927,
+    "lng": 137.160114,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146790,6 +148190,8 @@
     "city": "静岡市葵区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.9718872,
+    "lng": 138.3834397,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146807,6 +148209,8 @@
     "city": "帯広市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 42.9224148,
+    "lng": 143.2032282,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146824,6 +148228,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1690237,
+    "lng": 136.9352158,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146841,6 +148247,8 @@
     "city": "名古屋市名東区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1576902,
+    "lng": 137.0132661,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146858,6 +148266,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1766202,
+    "lng": 136.9201057,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146875,6 +148285,8 @@
     "city": "苫小牧市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 42.6329713,
+    "lng": 141.5990929,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146892,6 +148304,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1755954,
+    "lng": 136.892019,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146909,6 +148323,8 @@
     "city": "豊橋市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7673515,
+    "lng": 137.4228521,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146926,6 +148342,8 @@
     "city": "三島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1017411,
+    "lng": 138.9230753,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146943,6 +148361,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1769376,
+    "lng": 136.9114586,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146960,6 +148380,8 @@
     "city": "つくば市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.090646,
+    "lng": 140.1092273,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146977,6 +148399,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.3363712,
+    "lng": 139.4860751,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -146994,6 +148418,8 @@
     "city": "花巻市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 39.387222,
+    "lng": 141.113341,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147011,6 +148437,8 @@
     "city": "蒲郡市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.8057712,
+    "lng": 137.2814498,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147028,6 +148456,8 @@
     "city": "南都留郡山中湖村",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4203967,
+    "lng": 138.9171632,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147045,6 +148475,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4426233,
+    "lng": 139.6471343,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147062,6 +148494,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4486726,
+    "lng": 139.6374584,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147079,6 +148513,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4411028,
+    "lng": 139.6269789,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147096,6 +148532,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 43.0555211,
+    "lng": 141.3503383,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147113,6 +148551,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4432859,
+    "lng": 139.6470823,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147130,6 +148570,8 @@
     "city": "北佐久郡軽井沢町",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.3471321,
+    "lng": 138.6211468,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147147,6 +148589,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6617079,
+    "lng": 139.7354079,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147164,6 +148608,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9065409,
+    "lng": 139.6275897,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147181,6 +148627,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5779513,
+    "lng": 130.3799573,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147198,6 +148646,8 @@
     "city": "名護市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.5951296,
+    "lng": 127.9714838,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147215,6 +148665,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6772812,
+    "lng": 139.7362031,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147232,6 +148684,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6952233,
+    "lng": 135.4809112,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147249,6 +148703,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6629983,
+    "lng": 139.6946427,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147266,6 +148722,8 @@
     "city": "岡山市北区",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6693304,
+    "lng": 133.9312268,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147283,6 +148741,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.701804,
+    "lng": 135.5113017,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147300,6 +148760,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6953648,
+    "lng": 139.7696926,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147317,6 +148779,8 @@
     "city": "那覇市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 26.2166877,
+    "lng": 127.6819842,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147334,6 +148798,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7471506,
+    "lng": 139.704282,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147351,6 +148817,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7932175,
+    "lng": 139.9379818,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147368,6 +148836,8 @@
     "city": "春日部市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.9715686,
+    "lng": 139.7570466,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147385,6 +148855,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.722034,
+    "lng": 139.78026,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147402,6 +148874,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6502165,
+    "lng": 139.7198807,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147419,6 +148893,8 @@
     "city": "福島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 37.7684493,
+    "lng": 140.4545705,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147436,6 +148912,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6295367,
+    "lng": 139.6904301,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147453,6 +148931,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7476903,
+    "lng": 139.8036668,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147470,6 +148950,8 @@
     "city": "佐世保市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.1687395,
+    "lng": 129.7242293,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147487,6 +148969,8 @@
     "city": "川越市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.924876,
+    "lng": 139.485226,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147504,6 +148988,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6912857,
+    "lng": 140.0516916,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147521,6 +149007,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6601087,
+    "lng": 139.8158454,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147538,6 +149026,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6865397,
+    "lng": 139.7843606,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147555,6 +149045,8 @@
     "city": "佐世保市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.151753,
+    "lng": 129.746554,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147572,6 +149064,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.8355021,
+    "lng": 135.4808933,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147589,6 +149083,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1720643,
+    "lng": 136.8862069,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147606,6 +149102,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7036463,
+    "lng": 139.5957947,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147623,6 +149121,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4135575,
+    "lng": 139.5973584,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147640,6 +149140,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5723838,
+    "lng": 139.6948643,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147657,6 +149159,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6678205,
+    "lng": 139.717229,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147674,6 +149178,8 @@
     "city": "鹿児島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 31.5906311,
+    "lng": 130.5556401,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147691,6 +149197,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6775273,
+    "lng": 135.5035207,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147708,6 +149216,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6871484,
+    "lng": 135.49337,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147725,6 +149235,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.6979187,
+    "lng": 135.1917435,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147742,6 +149254,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.721271,
+    "lng": 139.7803129,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147759,6 +149273,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6448547,
+    "lng": 139.7280614,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147776,6 +149292,8 @@
     "city": "秋田市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 39.7160531,
+    "lng": 140.1213625,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147793,6 +149311,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5755367,
+    "lng": 130.4019157,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147810,6 +149330,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7409392,
+    "lng": 135.326762,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147827,6 +149349,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.6433499,
+    "lng": 139.6728336,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147844,6 +149368,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.3898132,
+    "lng": 132.4640269,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147861,6 +149387,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 34.7107354,
+    "lng": 135.5369905,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147878,6 +149406,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1856452,
+    "lng": 136.9344062,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147895,6 +149425,8 @@
     "city": "岡谷市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 36.0315758,
+    "lng": 138.0750574,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147912,6 +149444,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7022408,
+    "lng": 139.7408944,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147929,6 +149463,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 33.5886388,
+    "lng": 130.394426,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147946,6 +149482,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7108133,
+    "lng": 139.7037919,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147963,6 +149501,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.5857422,
+    "lng": 139.7267277,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147980,6 +149520,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.7086112,
+    "lng": 139.7741197,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -147997,6 +149539,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.8602205,
+    "lng": 139.9678196,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -148014,6 +149558,8 @@
     "city": "岐阜市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4079607,
+    "lng": 136.7558311,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -148031,6 +149577,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.4455403,
+    "lng": 139.6468473,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -148048,6 +149596,8 @@
     "city": "",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 35.1690819,
+    "lng": 136.9447914,
     "awardYear": 2026,
     "isCurrent": true
   },
@@ -148065,6 +149615,8 @@
     "city": "鹿児島市",
     "googleMapUrl": "",
     "googleMapRating": 0,
+    "lat": 31.5842531,
+    "lng": 130.5216442,
     "awardYear": 2026,
     "isCurrent": true
   }
