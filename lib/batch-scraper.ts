@@ -58,7 +58,7 @@ const CLOSED_WEEKDAYS = new RegExp(
   `(?:^|\\s)(${WEEKDAY}(?:・${WEEKDAY})*) 定休日`
 );
 const BOILERPLATE =
-  /(?:営業時間・定休日)?は変更となる場合.*|お店が更新（[^）]*）|\d+\s*(?:分|時間|日|週間|[ヶか]月|年)前\s*更新|\d{4}\/\d{2}\s*更新|ご来店前に店舗にご確認ください。?/g;
+  /(?:営業時間・定休日)?は、?変更となる場合.*|お店が更新（[^）]*）|\d+\s*(?:分|時間|日|週間|[ヶか]月|年)前\s*更新|\d{4}\/\d{2}\s*更新|ご来店前に店舗にご確認ください。?/g;
 
 function parseClosedNote(rawNote: string): string {
   return rawNote
