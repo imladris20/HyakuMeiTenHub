@@ -178,6 +178,11 @@ export async function scrapeAllShops() {
             city: "", // To be filled
             googleMapUrl: "",
             googleMapRating: 0,
+            // The award year only appears in the thumbnail path
+            awardYear:
+              Number(s.thumbnailUrl.match(/hyakumeiten(\d{4})\//)?.[1]) ||
+              new Date().getFullYear(),
+            isCurrent: true,
           });
         }
       }

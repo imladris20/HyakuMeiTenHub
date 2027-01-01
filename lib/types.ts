@@ -20,4 +20,8 @@ export interface IShop {
   googleMapRating?: number;
   lat?: number;
   lng?: number;
+  /** Most recent year the shop was selected, as far as we know */
+  awardYear: number;
+  /** Whether the shop is in the latest list of its category */
+  isCurrent: boolean;
 }
