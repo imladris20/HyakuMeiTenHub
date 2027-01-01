@@ -34,6 +34,14 @@ function ShopThumbnail({ src, alt }: { src: string; alt: string }) {
   );
 }
 
+function NotProvided() {
+  return (
+    <span className="text-base-content/40 font-sans text-xs whitespace-nowrap">
+      未提供
+    </span>
+  );
+}
+
 export default function HomePage() {
   const [allShops, setAllShops] = useState<IShop[]>([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -46,6 +54,7 @@ export default function HomePage() {
   const [inputPrice, setInputPrice] = useState("");
   const [inputSearchTerm, setInputSearchTerm] = useState("");
   const [inputMinRating, setInputMinRating] = useState("");
+  const [inputStatus, setInputStatus] = useState("");
 
   // Location Input State
   const [inputLocation, setInputLocation] = useState("");
@@ -61,6 +70,7 @@ export default function HomePage() {
     price: "",
     term: "",
     minRating: "",
+    status: "",
     // Location Search State
     location: null as { lat: number; lng: number; address: string } | null,
   });
@@ -199,12 +209,18 @@ export default function HomePage() {
   // -- Filtering Logic (Using activeSearch) --
   const filteredShops = useMemo(() => {
     return allShops.filter((shop) => {
+      if (activeSearch.status === "current" && !shop.isCurrent) return false;
+      if (activeSearch.status === "past" && shop.isCurrent) return false;
+
       // 1. Location Logic: If location is active, strictly filter by distance availability?
       // Actually, we just need to ensure we can calc distance.
       // But the requirement says "Disable Pref/City/Name" if location is active.
       // So we IGNORE Pref/City/Name filters if activeSearch.location is present.
 
       if (activeSearch.location) {
+        // Without coordinates there is no distance to rank by
+        if (!shop.lat || !shop.lng) return false;
+
         // Only apply Category (if set), Price (if set), Term is disabled logic-wise per requirement,
         // but technically "Name" input is disabled in UI.
         // Also Rating.
@@ -291,14 +307,17 @@ export default function HomePage() {
       if (sortKey === "price") {
         const valA = parsePrice(a.price);
         const valB = parsePrice(b.price);
+        if (valA < 0 || valB < 0) return valB < 0 ? (valA < 0 ? 0 : -1) : 1;
         if (valA < valB) return sortOrder === "asc" ? -1 : 1;
         if (valA > valB) return sortOrder === "asc" ? 1 : -1;
         return 0;
       }
 
       // Normal Sort
-      let valA: string | number | undefined = a[key as keyof IShop];
-      let valB: string | number | undefined = b[key as keyof IShop];
+      let valA: string | number | undefined =
+        a[key as Exclude<keyof IShop, "isCurrent">];
+      let valB: string | number | undefined =
+        b[key as Exclude<keyof IShop, "isCurrent">];
 
       if (sortKey === "rating") {
         valA = a.rating;
@@ -306,6 +325,7 @@ export default function HomePage() {
       }
       if (valA === undefined) valA = "";
       if (valB === undefined) valB = "";
+      if (!valA || !valB) return !valB ? (!valA ? 0 : -1) : 1;
 
       if (valA < valB) return sortOrder === "asc" ? -1 : 1;
       if (valA > valB) return sortOrder === "asc" ? 1 : -1;
@@ -377,6 +397,7 @@ export default function HomePage() {
           price: inputPrice,
           term: inputSearchTerm,
           minRating: inputMinRating,
+          status: inputStatus,
           location,
         });
         setIsDefaultView(false);
@@ -428,6 +449,7 @@ export default function HomePage() {
       price: inputPrice,
       term: inputSearchTerm,
       minRating: inputMinRating,
+      status: inputStatus,
       location: loc, // Commit location
     });
 
@@ -455,6 +477,7 @@ export default function HomePage() {
     setInputPrice("");
     setInputSearchTerm("");
     setInputMinRating("");
+    setInputStatus("");
     setInputLocation("");
     setPendingLocation(null);
 
@@ -465,6 +488,7 @@ export default function HomePage() {
       price: "",
       term: "",
       minRating: "",
+      status: "",
       location: null,
     });
 
@@ -662,6 +686,23 @@ export default function HomePage() {
                 <option value="3.5">3.5+</option>
                 <option value="3.8">3.8+</option>
                 <option value="4.0">4.0+</option>
+              </select>
+            </div>
+
+            <div className="form-control">
+              <label className="label">
+                <span className="label-text text-sm font-semibold md:text-base">
+                  入選狀態
+                </span>
+              </label>
+              <select
+                className="select select-bordered select-primary mt-2 w-full"
+                value={inputStatus}
+                onChange={(e) => setInputStatus(e.target.value)}
+              >
+                <option value="">全部</option>
+                <option value="current">最新榜單</option>
+                <option value="past">曾入選</option>
               </select>
             </div>
 
@@ -890,6 +931,11 @@ export default function HomePage() {
                             {shop.name}
                           </a>
                         </div>
+                        {!shop.isCurrent && (
+                          <span className="badge badge-neutral badge-soft badge-sm whitespace-nowrap">
+                            曾入選 {shop.awardYear}
+                          </span>
+                        )}
                         <div className="text-base-content/60 mt-0.5 max-w-48 text-xs">
                           {shop.address}
                         </div>
@@ -912,21 +958,27 @@ export default function HomePage() {
                       )}
 
                       <td className="whitespace-nowrap">{shop.prefecture}</td>
-                      <td className="whitespace-nowrap">{shop.city}</td>
+                      <td className="whitespace-nowrap">
+                        {shop.city || <NotProvided />}
+                      </td>
                       <td>
-                        <div className="flex items-baseline gap-1">
-                          <span className="text-amber-500">★</span>
-                          <span className="font-mono">{shop.rating}</span>
-                        </div>
+                        {shop.rating ? (
+                          <div className="flex items-baseline gap-1">
+                            <span className="text-amber-500">★</span>
+                            <span className="font-mono">{shop.rating}</span>
+                          </div>
+                        ) : (
+                          <NotProvided />
+                        )}
                       </td>
                       <td className="font-mono text-xs whitespace-nowrap">
-                        {shop.price || "-"}
+                        {shop.price || <NotProvided />}
                       </td>
                       <td
                         className="max-w-60 truncate text-xs"
                         title={shop.closedDay}
                       >
-                        {shop.closedDay || "-"}
+                        {shop.closedDay || <NotProvided />}
                       </td>
                     </tr>
                   )
