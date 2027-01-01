@@ -4,6 +4,14 @@ import { type Browser, type Page, chromium } from "playwright";
 
 import { CATEGORY_TRANSLATION_MAP } from "@/lib/constants";
 
+import {
+  DATA_DIR,
+  SHOPS_FILE,
+  appendProgress,
+  readProgress,
+  readShops,
+  saveShops,
+} from "./shops-file";
 import type { ICategory, IShop } from "./types";
 
 export const BASE_URL = "https://award.tabelog.com";
@@ -13,8 +21,6 @@ const CONCURRENCY_LIMIT = 3;
 const PAUSE_MS = 700;
 // Tabelog answers 403 when it refuses a connection, e.g. one from outside Japan
 const MAX_FAILURES_IN_A_ROW = 3;
-const DATA_DIR = path.join(process.cwd(), "data");
-const OUTPUT_FILE = path.join(DATA_DIR, "shops.json");
 // Every shop page read so far, so an interrupted run can continue
 const PROGRESS_FILE = path.join(DATA_DIR, ".scrape-progress.jsonl");
 
@@ -105,28 +111,6 @@ function roundCoordinate(value: number): number {
 
 function normalizeUrl(url: string): string {
   return url.replace(/\/$/, "");
-}
-
-function readShops(): IShop[] {
-  if (!fs.existsSync(OUTPUT_FILE)) return [];
-  return JSON.parse(fs.readFileSync(OUTPUT_FILE, "utf-8"));
-}
-
-function saveShops(shops: IShop[]) {
-  // Write to a side file first, so a crash cannot leave half a file behind
-  const tempFile = `${OUTPUT_FILE}.tmp`;
-  fs.writeFileSync(tempFile, `${JSON.stringify(shops, null, 2)}\n`);
-  fs.renameSync(tempFile, OUTPUT_FILE);
-}
-
-function readProgress(): Map<string, ProgressEntry> {
-  if (!fs.existsSync(PROGRESS_FILE)) return new Map();
-  const entries = fs
-    .readFileSync(PROGRESS_FILE, "utf-8")
-    .split("\n")
-    .filter(Boolean)
-    .map((line) => JSON.parse(line) as ProgressEntry);
-  return new Map(entries.map((entry) => [entry.url, entry]));
 }
 
 /**
@@ -400,7 +384,7 @@ async function scrapeDetails(
   browser: Browser,
   shops: IShop[]
 ): Promise<boolean> {
-  const done = readProgress();
+  const done = readProgress<ProgressEntry>(PROGRESS_FILE);
   const queue = shops.filter((shop) => !done.has(shop.url));
   const total = queue.length;
   console.log(
@@ -411,8 +395,7 @@ async function scrapeDetails(
   let failedCount = 0;
   let failuresInARow = 0;
   const shouldStop = () => failuresInARow >= MAX_FAILURES_IN_A_ROW;
-  const record = (entry: ProgressEntry) =>
-    fs.appendFileSync(PROGRESS_FILE, `${JSON.stringify(entry)}\n`);
+  const record = (entry: ProgressEntry) => appendProgress(PROGRESS_FILE, entry);
 
   async function worker() {
     const page = await newLightPage(browser);
@@ -488,9 +471,9 @@ export async function scrapeAllShops({ detailsOnly = false } = {}) {
 
     const isFinished = await scrapeDetails(browser, shops);
 
-    const details = readProgress();
+    const details = readProgress<ProgressEntry>(PROGRESS_FILE);
     saveShops(shops.map((shop) => mergeDetails(shop, details.get(shop.url))));
-    console.log(`\n💾 Saved ${shops.length} shops to ${OUTPUT_FILE}`);
+    console.log(`\n💾 Saved ${shops.length} shops to ${SHOPS_FILE}`);
 
     // Kept after an incomplete run, so the next one only reads what is missing
     if (isFinished) fs.rmSync(PROGRESS_FILE, { force: true });

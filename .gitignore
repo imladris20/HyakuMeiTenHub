@@ -22,6 +22,7 @@
 
 # scraper progress
 /data/.scrape-progress.jsonl
+/data/.google-progress.jsonl
 /data/shops.json.tmp
 
 # misc

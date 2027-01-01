@@ -80,7 +80,21 @@ bun run scrape:details
 - **可以中斷續跑**：連續失敗 3 次會自動停止，再次執行同一個指令就會從中斷處繼續。
 - **座標**：直接取自 Tabelog 店家頁，不會用到 Google Maps API。
 
-### 3. 啟動開發伺服器
+### 3. 更新 Google 評分與地圖連結
+
+```bash
+# 只讀還沒有 Google 連結的店，適合加入新店之後執行
+bun run scrape:google --missing
+
+# 重新讀取全部店家（約需 5 小時）
+bun run scrape:google
+```
+
+- **不使用 Google Maps API**：直接讀取公開的 Google 地圖頁面，不會用到額度。
+- **會核對是不是同一間店**：位置要在 300 公尺內，店名也要對得上；對不上的會列在最後，並保留原本的資料。
+- **可以中斷續跑**：Google 要求驗證時會自動停止，之後再次執行同一個指令即可繼續。
+
+### 4. 啟動開發伺服器
 
 ```bash
 bun run dev
@@ -97,6 +111,8 @@ bun run dev
   - `api/shops/`：回傳 JSON 資料的 API。
 - `lib/`：核心邏輯與爬蟲。
   - `batch-scraper.ts`：Playwright 全域抓取腳本。
+  - `google-rating-scraper.ts`：讀取 Google 評分與地圖連結。
+  - `shop-name-match.ts`：比對 Tabelog 與 Google 的店名。
   - `constants.ts`：分類翻譯與定義檔。
 - `data/`：存放產生的資料檔。
 
