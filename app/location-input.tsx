@@ -1,6 +1,7 @@
 "use client";
 
 import { type KeyboardEvent, useEffect, useRef, useState } from "react";
+
 import {
   type PlaceSuggestion,
   fetchPlaceSuggestions,

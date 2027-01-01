@@ -1,8 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
+
+import Image from "next/image";
+
 import { IoLocationSharp } from "react-icons/io5";
+
 import { geocode } from "../lib/google-maps";
 import type { IShop } from "../lib/types";
 import icon from "./assets/icon.png";
