@@ -20,6 +20,11 @@
 # production
 /build
 
+# scraper progress
+/data/.scrape-progress.jsonl
+/data/.google-progress.jsonl
+/data/shops.json.tmp
+
 # misc
 .DS_Store
 *.pem

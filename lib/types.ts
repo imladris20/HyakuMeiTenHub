@@ -16,6 +16,8 @@ export interface IShop {
   prefecture: string;
   city: string;
   thumbnailUrl: string;
+  /** Tabelog's own notice, e.g. 閉店, 移転, 掲載保留; absent for open shops */
+  tabelogStatus?: string;
   googleMapUrl?: string;
   googleMapRating?: number;
   lat?: number;

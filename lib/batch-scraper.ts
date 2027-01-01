@@ -1,24 +1,43 @@
 import * as fs from "fs";
 import * as path from "path";
-import { type Browser, chromium } from "playwright";
+import { type Browser, type Page, chromium } from "playwright";
 
 import { CATEGORY_TRANSLATION_MAP } from "@/lib/constants";
 
+import {
+  DATA_DIR,
+  SHOPS_FILE,
+  appendProgress,
+  readProgress,
+  readShops,
+  saveShops,
+} from "./shops-file";
 import type { ICategory, IShop } from "./types";
 
 export const BASE_URL = "https://award.tabelog.com";
 export const SHOP_IMAGE_PLACEHOLDER =
   "https://play-lh.googleusercontent.com/j7DSy_97R-L-uOlNnRbkioAMzLCEE9BIFsG_25-t97Kxifk3B1K9uo6fpbT9VVnQ5w=w240-h480-rw";
-const CONCURRENCY_LIMIT = 5;
-const DATA_DIR = path.join(process.cwd(), "data");
-const OUTPUT_FILE = path.join(DATA_DIR, "shops.json");
+const CONCURRENCY_LIMIT = 3;
+const PAUSE_MS = 700;
+// Tabelog answers 403 when it refuses a connection, e.g. one from outside Japan
+const MAX_FAILURES_IN_A_ROW = 3;
+// Every shop page read so far, so an interrupted run can continue
+const PROGRESS_FILE = path.join(DATA_DIR, ".scrape-progress.jsonl");
 
-async function createBrowser(): Promise<Browser> {
-  const launchOptions: Parameters<typeof chromium.launch>[0] = {
-    headless: true,
-  };
-  return chromium.launch(launchOptions);
+interface IShopDetails {
+  url: string;
+  address: string;
+  rating: number;
+  price: string;
+  closedDay: string;
+  businessHour: string;
+  lat?: number;
+  lng?: number;
+  tabelogStatus?: string;
 }
+
+/** A page that no longer exists is recorded too, so it is not read again. */
+type ProgressEntry = IShopDetails | { url: string; isGone: true };
 
 function parseAddress(fullAddress: string): { pref: string; city: string } {
   // e.g. 東京都新宿区... -> pref: 東京都, city: 新宿区
@@ -40,23 +59,85 @@ function parseAddress(fullAddress: string): { pref: string; city: string } {
   return { pref, city };
 }
 
-export async function scrapeAllShops() {
-  console.log("🚀 Starting Global Hyakumeiten Batch Scrape...");
+const WEEKDAY = "(?:月|火|水|木|金|土|日|祝日|祝前日|祝後日)";
+const CLOSED_WEEKDAYS = new RegExp(
+  `(?:^|\\s)(${WEEKDAY}(?:・${WEEKDAY})*) 定休日`
+);
+const BOILERPLATE =
+  /(?:営業時間・定休日)?は、?変更となる場合.*|お店が更新（[^）]*）|\d+\s*(?:分|時間|日|週間|[ヶか]月|年)前\s*更新|\d{4}\/\d{2}\s*更新|ご来店前に店舗にご確認ください。?/g;
 
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
+function parseClosedNote(rawNote: string): string {
+  return rawNote
+    .replace(/\s+/g, " ")
+    .replace(BOILERPLATE, "")
+    .split("■")
+    .map((part) => part.replace(/^[\s】・]+|[\s】・]+$/g, ""))
+    .filter((part) => !part.startsWith("営業時間"))
+    .map((part) =>
+      part
+        .replace(/^定休日\s*[:：]?\s*/, "")
+        .replace(/営業時間.*/, "")
+        .replace(/^[\s】・、+]+|[\s】・、+]+$/g, "")
+    )
+    .filter(Boolean)
+    .join(" ");
+}
+
+/**
+ * The hours table lists closed weekdays as "水 定休日". The free text next to
+ * it is mostly boilerplate, so it is kept only when it adds something.
+ */
+export function parseClosedDay(businessHour: string, rawNote: string): string {
+  const note = parseClosedNote(rawNote);
+  const weekdays = businessHour.match(CLOSED_WEEKDAYS)?.[1];
+  if (!weekdays) {
+    const fallback = businessHour
+      .replace(BOILERPLATE, "")
+      .match(/不定休|年中無休|無休/);
+    return note || fallback?.[0] || "";
   }
 
-  // Check if we really need to run (User mentioned logic: Run if missing or 1st of month)
-  // Logic will be handled by the caller or we force run here.
-  // For this script, we assume we ARE running it.
+  const addsDetail = /第|不定|隔週|隔月|年末|年始|臨時|祝|休/.test(note);
+  const repeatsWeekdays = [...note.replace(/曜日?|祝日|定休日?/g, "")].every(
+    (char) => `${weekdays}、,/ `.includes(char)
+  );
+  return addsDetail && !repeatsWeekdays ? `${weekdays}（${note}）` : weekdays;
+}
 
-  const browser = await createBrowser();
-  const page = await browser.newPage();
+/** Seven decimals is about a centimetre; more only makes the file bigger. */
+function roundCoordinate(value: number): number {
+  return Number(value.toFixed(7));
+}
 
-  // 1. Get Categories
-  console.log("1. Fetching Categories...");
-  await page.goto(`${BASE_URL}/hyakumeiten`, { waitUntil: "domcontentloaded" });
+function normalizeUrl(url: string): string {
+  return url.replace(/\/$/, "");
+}
+
+/**
+ * Everything we read is in the HTML itself. Skipping scripts, images and
+ * styles takes about an eighth of the processor time.
+ */
+async function newLightPage(browser: Browser): Promise<Page> {
+  const page = await browser.newPage({ javaScriptEnabled: false });
+  await page.route("**/*", (route) =>
+    route.request().resourceType() === "document"
+      ? route.continue()
+      : route.abort()
+  );
+  return page;
+}
+
+async function openPage(page: Page, url: string): Promise<number> {
+  const response = await page.goto(url, {
+    waitUntil: "domcontentloaded",
+    timeout: 30000,
+  });
+  return response?.status() ?? 0;
+}
+
+async function scrapeCategories(page: Page): Promise<ICategory[]> {
+  const status = await openPage(page, `${BASE_URL}/hyakumeiten`);
+  if (status !== 200) throw new Error(`Category page answered ${status}`);
 
   const rawSlugs = await page.evaluate(() => {
     const anchors = Array.from(
@@ -73,15 +154,15 @@ export async function scrapeAllShops() {
       .filter((v, i, a) => a.indexOf(v) === i);
   });
 
-  const categoryList: ICategory[] = rawSlugs
-    .filter((slug) => !["top", "history", "msg"].includes(slug))
+  return rawSlugs
+    .filter(
+      (slug) => !["top", "history", "msg", "categories", "dummy"].includes(slug)
+    )
     .map((fullSlug) => {
-      const lookupKey = fullSlug;
       const baseSlug = fullSlug.replace(/_east$|_west$|_tokyo$/, "");
-      const finalKey = CATEGORY_TRANSLATION_MAP[lookupKey]
-        ? lookupKey
-        : baseSlug;
-      const data = CATEGORY_TRANSLATION_MAP[finalKey];
+      const data =
+        CATEGORY_TRANSLATION_MAP[fullSlug] ??
+        CATEGORY_TRANSLATION_MAP[baseSlug];
 
       if (!data) {
         return {
@@ -98,214 +179,315 @@ export async function scrapeAllShops() {
         japaneseName: data.jp,
       };
     });
+}
 
-  console.log(`✅ Found ${categoryList.length} Categories.`);
+async function scrapeCategoryShops(
+  page: Page,
+  category: ICategory
+): Promise<IShop[]> {
+  // NOTE: Removed `?pref=xxx`. We want the whole list.
+  const status = await openPage(
+    page,
+    `${BASE_URL}/hyakumeiten/${category.name}`
+  );
+  if (status !== 200) throw new Error(`List page answered ${status}`);
 
-  const allShopsMap = new Map<string, IShop>();
+  const items = await page.evaluate(() =>
+    Array.from(document.querySelectorAll(".hyakumeiten-shop__item")).map(
+      (item) => ({
+        name: item
+          .querySelector(".hyakumeiten-shop__name")
+          ?.textContent?.trim(),
+        url: item.querySelector<HTMLAnchorElement>("a.hyakumeiten-shop__target")
+          ?.href,
+        address:
+          item.querySelector(".hyakumeiten-shop__area")?.textContent?.trim() ??
+          "",
+        thumbnailUrl: item
+          .querySelector(".hyakumeiten-shop__img img")
+          ?.getAttribute("data-src"),
+      })
+    )
+  );
 
-  // 2. Iterate Categories
-  for (const cat of categoryList) {
-    console.log(
-      `\n📂 Processing Category: ${cat.traditionalChineseName} (${cat.name})...`
-    );
-    // NOTE: Removed `?pref=xxx`. We want the whole list.
-    const url = `${BASE_URL}/hyakumeiten/${cat.name}`;
+  return items.flatMap(({ name, url, address, thumbnailUrl }) => {
+    if (!name || !url) return [];
+    const thumbnail =
+      !thumbnailUrl || thumbnailUrl.endsWith(".gif")
+        ? SHOP_IMAGE_PLACEHOLDER
+        : thumbnailUrl.replace(/^\/\//, "https://");
+    return [
+      {
+        name,
+        category: category.traditionalChineseName,
+        url,
+        rating: 0,
+        address, // Only a station or a municipality until the details are read
+        thumbnailUrl: thumbnail,
+        price: "",
+        closedDay: "",
+        businessHour: "",
+        prefecture: "",
+        city: "",
+        googleMapUrl: "",
+        googleMapRating: 0,
+        // The award year only appears in the thumbnail path
+        awardYear:
+          Number(thumbnail.match(/hyakumeiten(\d{4})\//)?.[1]) ||
+          new Date().getFullYear(),
+        isCurrent: true,
+      },
+    ];
+  });
+}
 
+/** Read every award list. A shop in several lists keeps its first category. */
+async function scrapeLists(browser: Browser) {
+  const page = await newLightPage(browser);
+  const listed = new Map<string, IShop>();
+  let hasFailure = false;
+
+  console.log("1. Fetching Categories...");
+  const categories = await scrapeCategories(page);
+  console.log(`✅ Found ${categories.length} Categories.`);
+
+  for (const category of categories) {
     try {
-      await page.goto(url, { waitUntil: "domcontentloaded" });
-
-      try {
-        await Promise.race([
-          page.waitForSelector(".hyakumeiten-shop__item", { timeout: 3000 }),
-          page.getByText("該当する店舗はありません").waitFor({ timeout: 3000 }),
-        ]);
-      } catch {}
-
-      // Scrape List Page
-      const shops = await page.evaluate((categoryName) => {
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        const results: any[] = [];
-        const items = document.querySelectorAll(".hyakumeiten-shop__item");
-
-        items.forEach((item) => {
-          const nameEl = item.querySelector(".hyakumeiten-shop__name");
-          const anchorEl = item.querySelector("a.hyakumeiten-shop__target");
-          const areaEl = item.querySelector(".hyakumeiten-shop__area");
-          // Extract Thumbnail
-          // User suggestion: check hyakumeiten-shop__img div
-          // Fix: Check data-original first to avoid placeholder GIFs
-          const imgEl = item.querySelector(".hyakumeiten-shop__img img");
-          let thumbUrl = imgEl?.getAttribute("data-src");
-
-          if (thumbUrl && thumbUrl.endsWith(".gif")) {
-            thumbUrl = SHOP_IMAGE_PLACEHOLDER;
-          }
-
-          if (thumbUrl && thumbUrl.startsWith("//")) {
-            thumbUrl = `https:${thumbUrl}`;
-          }
-
-          if (nameEl && anchorEl) {
-            results.push({
-              category: categoryName,
-              name: nameEl.textContent?.trim(),
-              url: (anchorEl as HTMLAnchorElement).href,
-              address: areaEl?.textContent?.trim() || "",
-              rating: 0,
-              thumbnailUrl: thumbUrl ?? SHOP_IMAGE_PLACEHOLDER,
-              // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            } as any); // Use any for internal evaluate result, cast later
-          }
-        });
-        return results;
-      }, cat.traditionalChineseName);
-
-      for (const s of shops) {
-        // Normalize URL
-        const normalizedUrl = s.url.replace(/\/$/, "");
-        if (!allShopsMap.has(normalizedUrl)) {
-          allShopsMap.set(normalizedUrl, {
-            name: s.name,
-            category: s.category, // First category found
-            url: s.url,
-            rating: 0,
-            address: s.address, // Placeholder, will update
-            thumbnailUrl: s.thumbnailUrl,
-            price: "",
-            closedDay: "",
-            businessHour: "",
-            prefecture: "", // To be filled
-            city: "", // To be filled
-            googleMapUrl: "",
-            googleMapRating: 0,
-            // The award year only appears in the thumbnail path
-            awardYear:
-              Number(s.thumbnailUrl.match(/hyakumeiten(\d{4})\//)?.[1]) ||
-              new Date().getFullYear(),
-            isCurrent: true,
-          });
-        }
+      const shops = await scrapeCategoryShops(page, category);
+      for (const shop of shops) {
+        const url = normalizeUrl(shop.url);
+        if (!listed.has(url)) listed.set(url, shop);
       }
       console.log(
-        `   Found ${shops.length} shops in this category. Total unique: ${allShopsMap.size}`
+        `   ${category.name}: ${shops.length} shops. Total unique: ${listed.size}`
       );
     } catch (e) {
-      console.error(`   Error processing category ${cat.name}:`, e);
+      hasFailure = true;
+      console.error(`   Error processing category ${category.name}:`, e);
     }
   }
 
-  // 3. Detail Scraping
-  const uniqueShops = Array.from(allShopsMap.values());
+  await page.close();
+  return { listed, hasFailure };
+}
+
+/** Shops missing from the lists are never removed; they stop being current. */
+function mergeLists(
+  existing: IShop[],
+  { listed, hasFailure }: Awaited<ReturnType<typeof scrapeLists>>
+): IShop[] {
+  const currentCount = existing.filter((shop) => shop.isCurrent).length;
+  // A failed or half-empty read must not turn current shops into past ones
+  const isComplete = !hasFailure && listed.size > currentCount * 0.8;
+  if (!isComplete) {
+    console.warn("⚠️ Lists look incomplete, so no shop is marked as past.");
+  }
+
+  const merged = existing.map((shop) => {
+    const latest = listed.get(normalizeUrl(shop.url));
+    if (!latest) return isComplete ? { ...shop, isCurrent: false } : shop;
+    return {
+      ...shop,
+      thumbnailUrl: latest.thumbnailUrl,
+      awardYear: latest.awardYear,
+      isCurrent: true,
+    };
+  });
+  const known = new Set(existing.map((shop) => normalizeUrl(shop.url)));
+  const added = [...listed].flatMap(([url, shop]) =>
+    known.has(url) ? [] : [shop]
+  );
   console.log(
-    `\n📋 Starting Detail Scraping for ${uniqueShops.length} shops...`
+    `🔀 ${added.length} new shops, ${merged.filter((shop) => !shop.isCurrent).length} past shops kept.`
+  );
+  return [...merged, ...added];
+}
+
+async function readShopPage(page: Page, url: string): Promise<IShopDetails> {
+  const raw = await page.evaluate(() => {
+    const address =
+      document
+        .querySelector(".rstinfo-table__address")
+        ?.textContent?.trim()
+        .replace(/\s+/g, " ") ?? "";
+
+    let price = "";
+    let closedNote = "";
+    let businessHour = "";
+
+    document.querySelectorAll(".rstinfo-table tr").forEach((row) => {
+      const header = row.querySelector("th")?.textContent?.trim() || "";
+      const cell = row.querySelector("td");
+      const txt = cell?.textContent?.trim() || "";
+
+      if (header.includes("予算")) {
+        const priceEl = cell?.querySelector(".rstinfo-table__budget-item em");
+        price = priceEl
+          ? priceEl.textContent?.trim() || ""
+          : txt.split("\n")[0]?.trim() || "";
+      }
+      if (header.includes("営業時間")) businessHour = txt;
+      if (header.includes("定休日")) closedNote = txt;
+    });
+
+    if (!closedNote) {
+      closedNote = businessHour.match(/定休日[:：]?\s*([^\n]+)/)?.[1] ?? "";
+    }
+
+    // Structured data meant for search engines; the only place with coordinates
+    const geo = Array.from(
+      document.querySelectorAll('script[type="application/ld+json"]')
+    )
+      .map((script) => {
+        try {
+          return JSON.parse(script.textContent ?? "")?.geo;
+        } catch {
+          return undefined;
+        }
+      })
+      .find(Boolean);
+
+    return {
+      address,
+      price,
+      closedNote,
+      businessHour: businessHour.replace(/\s+/g, " ").trim(),
+      rating:
+        document
+          .querySelector(".rdheader-rating__score-val-dtl")
+          ?.textContent?.trim() ?? "",
+      // Scoped to the shop's own table; other shops on the page have badges too
+      tabelogStatus:
+        document
+          .querySelector(".rstinfo-table__name-wrap .c-badge-rst-status")
+          ?.textContent?.trim() || undefined,
+      lat: Number(geo?.latitude) || undefined,
+      lng: Number(geo?.longitude) || undefined,
+    };
+  });
+
+  return {
+    url,
+    address: raw.address,
+    rating: parseFloat(raw.rating) || 0,
+    price: raw.price.replace(/～/g, "-").replace(/￥/g, "¥"),
+    closedDay: parseClosedDay(raw.businessHour, raw.closedNote),
+    businessHour: raw.businessHour,
+    lat: raw.lat && roundCoordinate(raw.lat),
+    lng: raw.lng && roundCoordinate(raw.lng),
+    tabelogStatus: raw.tabelogStatus,
+  };
+}
+
+/** Returns false when the run stopped early. */
+async function scrapeDetails(
+  browser: Browser,
+  shops: IShop[]
+): Promise<boolean> {
+  const done = readProgress<ProgressEntry>(PROGRESS_FILE);
+  const queue = shops.filter((shop) => !done.has(shop.url));
+  const total = queue.length;
+  console.log(
+    `\n📋 Reading ${total} shop pages (${done.size} already done)...`
   );
 
   let completedCount = 0;
+  let failedCount = 0;
+  let failuresInARow = 0;
+  const shouldStop = () => failuresInARow >= MAX_FAILURES_IN_A_ROW;
+  const record = (entry: ProgressEntry) => appendProgress(PROGRESS_FILE, entry);
 
-  async function processShop(shop: IShop, browserInstance: Browser) {
-    const p = await browserInstance.newPage();
-    try {
-      await p.goto(shop.url, { waitUntil: "domcontentloaded", timeout: 30000 });
-
-      const details = await p.evaluate(() => {
-        // Full Address
-        let fullAddress = "";
-        const addrEl = document.querySelector(".rstinfo-table__address");
-        if (addrEl) {
-          fullAddress = addrEl.textContent?.trim().replace(/\s+/g, " ") || "";
-        }
-
-        let price = "";
-        let closedDay = "";
-        let businessHour = "";
-
-        const rows = Array.from(document.querySelectorAll(".rstinfo-table tr"));
-        rows.forEach((row) => {
-          const header = row.querySelector("th")?.textContent?.trim() || "";
-          const cell = row.querySelector("td");
-          const txt = cell?.textContent?.trim() || "";
-
-          if (header.includes("予算")) {
-            const priceEl = cell?.querySelector(
-              ".rstinfo-table__budget-item em"
-            );
-            price = priceEl
-              ? priceEl.textContent?.trim() || ""
-              : txt.split("\n")[0]?.trim() || "";
-          }
-          if (header.includes("営業時間")) businessHour = txt;
-          if (header.includes("定休日")) closedDay = txt;
-        });
-
-        // Format Price
-        if (price) {
-          if (price.includes("～"))
-            price = price.replace(/～/g, "-").replace(/￥/g, "¥");
-          else if (price.includes("￥")) price = price.replace(/￥/g, "¥");
-        }
-
-        // Extract Rating (Detail Page)
-        const ratingEl = document.querySelector(
-          ".rdheader-rating__score-val-dtl"
-        );
-        const ratingVal = ratingEl?.textContent?.trim() || "0";
-
-        // Fallback for Closed Day from Business Hour
-        if (!closedDay && businessHour.includes("定休日")) {
-          const match = businessHour.match(/定休日[:：]?\s*([^\n]+)/);
-          if (match) closedDay = match[1] || "";
-        }
-
-        // Flatten business hour
-        if (businessHour)
-          businessHour = businessHour.replace(/\s+/g, " ").trim();
-
-        return { fullAddress, price, closedDay, businessHour, ratingVal };
-      });
-
-      shop.address = details.fullAddress || shop.address;
-      shop.price = details.price;
-      shop.closedDay = details.closedDay;
-      shop.businessHour = details.businessHour;
-
-      const r = parseFloat(details.ratingVal);
-      shop.rating = isNaN(r) ? 0 : r;
-
-      // Parse City/Pref
-      const location = parseAddress(shop.address);
-      shop.prefecture = location.pref;
-      shop.city = location.city;
-    } catch (e) {
-      console.error(`Error processing ${shop.name}: ${e}`);
-    } finally {
-      await p.close();
-    }
-  }
-
-  // Queue system
-  const queue = [...uniqueShops];
   async function worker() {
-    while (queue.length > 0) {
-      const s = queue.shift();
-      if (!s) break;
-      await processShop(s, browser);
+    const page = await newLightPage(browser);
+    while (!shouldStop()) {
+      const shop = queue.shift();
+      if (!shop) break;
+      try {
+        const status = await openPage(page, shop.url);
+        if (status === 404 || status === 410) {
+          console.warn(`   👻 Page is gone: ${shop.name} ${shop.url}`);
+          record({ url: shop.url, isGone: true });
+        } else if (status !== 200) {
+          throw new Error(`answered ${status}`);
+        } else {
+          const details = await readShopPage(page, shop.url);
+          if (!details.address) throw new Error("has no address");
+          record(details);
+        }
+        failuresInARow = 0;
+      } catch (e) {
+        failedCount++;
+        failuresInARow++;
+        console.error(`   ❌ ${shop.name} ${shop.url}: ${e}`);
+      }
       completedCount++;
-      if (completedCount % 20 === 0)
-        console.log(`   Progress: ${completedCount}/${uniqueShops.length}`);
+      if (completedCount % 100 === 0)
+        console.log(`   Progress: ${completedCount}/${total}`);
+      await page.waitForTimeout(PAUSE_MS);
     }
+    await page.close();
   }
 
-  const workers = Array.from({ length: CONCURRENCY_LIMIT }, () => worker());
-  await Promise.all(workers);
+  await Promise.all(Array.from({ length: CONCURRENCY_LIMIT }, () => worker()));
 
-  await browser.close();
+  if (shouldStop()) {
+    console.error(
+      `\n🛑 Stopped after ${MAX_FAILURES_IN_A_ROW} failures in a row. Tabelog may be refusing this connection; run again later to continue.`
+    );
+  }
+  return !shouldStop() && failedCount === 0;
+}
 
-  // Save JSON
-  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(uniqueShops, null, 2));
-  console.log(`\n💾 Saved ${uniqueShops.length} shops to ${OUTPUT_FILE}`);
+/** Values that could not be read keep what the shop already had. */
+function mergeDetails(shop: IShop, entry?: ProgressEntry): IShop {
+  if (!entry || "isGone" in entry) return shop;
+  const { pref, city } = parseAddress(entry.address);
+  const position =
+    entry.lat && entry.lng ? { lat: entry.lat, lng: entry.lng } : {};
+  return {
+    ...shop,
+    address: entry.address,
+    prefecture: pref || shop.prefecture,
+    city: city || shop.city,
+    rating: entry.rating || shop.rating,
+    price: entry.price || shop.price,
+    closedDay: entry.businessHour ? entry.closedDay : shop.closedDay,
+    businessHour: entry.businessHour || shop.businessHour,
+    tabelogStatus: entry.tabelogStatus,
+    ...position,
+  };
+}
+
+export async function scrapeAllShops({ detailsOnly = false } = {}) {
+  console.log("🚀 Starting Global Hyakumeiten Batch Scrape...");
+  fs.mkdirSync(DATA_DIR, { recursive: true });
+
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const existing = readShops();
+    const shops = detailsOnly
+      ? existing
+      : mergeLists(existing, await scrapeLists(browser));
+
+    const isFinished = await scrapeDetails(browser, shops);
+
+    const details = readProgress<ProgressEntry>(PROGRESS_FILE);
+    saveShops(shops.map((shop) => mergeDetails(shop, details.get(shop.url))));
+    console.log(`\n💾 Saved ${shops.length} shops to ${SHOPS_FILE}`);
+
+    // Kept after an incomplete run, so the next one only reads what is missing
+    if (isFinished) fs.rmSync(PROGRESS_FILE, { force: true });
+  } finally {
+    await browser.close();
+  }
 }
 
 // Allow direct execution
 if (require.main === module) {
-  scrapeAllShops().catch(console.error);
+  scrapeAllShops({
+    detailsOnly: process.argv.includes("--details-only"),
+  }).catch((e) => {
+    console.error(e);
+    process.exitCode = 1;
+  });
 }
