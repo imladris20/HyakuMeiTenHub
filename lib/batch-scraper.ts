@@ -129,6 +129,20 @@ function readProgress(): Map<string, ProgressEntry> {
   return new Map(entries.map((entry) => [entry.url, entry]));
 }
 
+/**
+ * Everything we read is in the HTML itself. Skipping scripts, images and
+ * styles takes about an eighth of the processor time.
+ */
+async function newLightPage(browser: Browser): Promise<Page> {
+  const page = await browser.newPage({ javaScriptEnabled: false });
+  await page.route("**/*", (route) =>
+    route.request().resourceType() === "document"
+      ? route.continue()
+      : route.abort()
+  );
+  return page;
+}
+
 async function openPage(page: Page, url: string): Promise<number> {
   const response = await page.goto(url, {
     waitUntil: "domcontentloaded",
@@ -245,7 +259,7 @@ async function scrapeCategoryShops(
 
 /** Read every award list. A shop in several lists keeps its first category. */
 async function scrapeLists(browser: Browser) {
-  const page = await browser.newPage();
+  const page = await newLightPage(browser);
   const listed = new Map<string, IShop>();
   let hasFailure = false;
 
@@ -401,7 +415,7 @@ async function scrapeDetails(
     fs.appendFileSync(PROGRESS_FILE, `${JSON.stringify(entry)}\n`);
 
   async function worker() {
-    const page = await browser.newPage();
+    const page = await newLightPage(browser);
     while (!shouldStop()) {
       const shop = queue.shift();
       if (!shop) break;
