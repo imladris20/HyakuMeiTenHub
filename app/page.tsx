@@ -3,9 +3,10 @@
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { IoLocationSharp } from "react-icons/io5";
-import { geocodeAddress } from "../lib/geocode-client";
+import { geocode } from "../lib/google-maps";
 import type { IShop } from "../lib/types";
 import icon from "./assets/icon.png";
+import { LocationInput } from "./location-input";
 
 function ShopThumbnail({ src, alt }: { src: string; alt: string }) {
   const [hasFailed, setHasFailed] = useState(false);
@@ -58,10 +59,8 @@ export default function HomePage() {
 
   // Location Input State
   const [inputLocation, setInputLocation] = useState("");
-  const locationInputRef = useRef<HTMLInputElement>(null);
+  const [selectedPlaceId, setSelectedPlaceId] = useState<string | null>(null);
   const resultsHeaderRef = useRef<HTMLHeadingElement>(null);
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const autocompleteRef = useRef<any>(null);
 
   const [activeSearch, setActiveSearch] = useState({
     pref: "",
@@ -121,37 +120,6 @@ export default function HomePage() {
       });
     }
   }, [isDefaultView, isLoading, activeSearch]);
-
-  // Initialize Google Autocomplete
-  useEffect(() => {
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    if (!locationInputRef.current || !(window as any).google) return;
-
-    if (!autocompleteRef.current) {
-      autocompleteRef.current =
-        new // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        (window as any).google.maps.places.Autocomplete(
-          locationInputRef.current,
-          {
-            types: ["geocode", "establishment"],
-            componentRestrictions: { country: "jp" }, // Restrict prediction to Japan
-            fields: ["geometry", "formatted_address"],
-          }
-        );
-
-      autocompleteRef.current.addListener("place_changed", () => {
-        const place = autocompleteRef.current?.getPlace();
-        if (place && place.geometry && place.geometry.location) {
-          const lat = place.geometry.location.lat();
-          const lng = place.geometry.location.lng();
-          const address = place.formatted_address || place.name || "";
-
-          setInputLocation(address);
-          setPendingLocation({ lat, lng, address });
-        }
-      });
-    }
-  }, []);
 
   // -- Options (Derived from all data) --
   const { uniquePrefs, uniqueCities, uniqueCategories, uniquePrices } =
@@ -389,6 +357,7 @@ export default function HomePage() {
         const address = `目前位置 (${latitude.toFixed(4)}, ${longitude.toFixed(4)})`;
         const location = { lat: latitude, lng: longitude, address };
         setInputLocation(address);
+        setSelectedPlaceId(null);
         setPendingLocation(location);
         setActiveSearch({
           pref: inputPref,
@@ -425,8 +394,11 @@ export default function HomePage() {
         // User selected from list or didn't change text after selection
         loc = pendingLocation;
       } else {
-        // User typed manually and didn't select, or changed text. Try strict geocoding.
-        const result = await geocodeAddress(inputLocation);
+        const result = await geocode(
+          selectedPlaceId
+            ? { placeId: selectedPlaceId }
+            : { address: inputLocation }
+        );
         if (result.status !== "ok") {
           alert(
             result.status === "not_found"
@@ -436,8 +408,10 @@ export default function HomePage() {
           setIsLoading(false);
           return;
         }
-        loc = { lat: result.lat, lng: result.lng, address: result.address };
-        setInputLocation(result.address);
+        // Keep the wording the user picked; only normalize free text
+        const address = selectedPlaceId ? inputLocation : result.address;
+        loc = { lat: result.lat, lng: result.lng, address };
+        setInputLocation(address);
         setPendingLocation(loc);
       }
     }
@@ -479,6 +453,7 @@ export default function HomePage() {
     setInputMinRating("");
     setInputStatus("");
     setInputLocation("");
+    setSelectedPlaceId(null);
     setPendingLocation(null);
 
     setActiveSearch({
@@ -545,15 +520,17 @@ export default function HomePage() {
                 </button>
               </div>
               <div className="mt-1 flex gap-2">
-                <input
-                  ref={locationInputRef}
-                  type="text"
-                  className="input input-bordered input-primary w-full"
-                  placeholder="輸入地址或地標 (例如: 東京駅、淺草寺)"
+                <LocationInput
                   value={inputLocation}
-                  onChange={(e) => {
-                    setInputLocation(e.target.value);
-                    // Reset pending location on any manual change to force re-geocode on search
+                  onChange={(value) => {
+                    setInputLocation(value);
+                    // Any manual edit invalidates the previously resolved place
+                    setSelectedPlaceId(null);
+                    setPendingLocation(null);
+                  }}
+                  onSelect={({ placeId, text }) => {
+                    setInputLocation(text);
+                    setSelectedPlaceId(placeId);
                     setPendingLocation(null);
                   }}
                 />
