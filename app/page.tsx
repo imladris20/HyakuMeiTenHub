@@ -3,8 +3,45 @@
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { IoLocationSharp } from "react-icons/io5";
+import { geocode } from "../lib/google-maps";
 import type { IShop } from "../lib/types";
 import icon from "./assets/icon.png";
+import { LocationInput } from "./location-input";
+
+function ShopThumbnail({ src, alt }: { src: string; alt: string }) {
+  const [hasFailed, setHasFailed] = useState(false);
+
+  if (!src || hasFailed) {
+    return (
+      <div className="bg-base-200 text-base-content/30 flex h-12 w-12 items-center justify-center rounded text-xs">
+        無圖片
+      </div>
+    );
+  }
+
+  return (
+    <div className="avatar">
+      <div className="ring-base-300 relative h-12 w-12 rounded ring-1 ring-offset-1">
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          className="rounded object-cover"
+          unoptimized
+          onError={() => setHasFailed(true)}
+        />
+      </div>
+    </div>
+  );
+}
+
+function NotProvided() {
+  return (
+    <span className="text-base-content/40 font-sans text-xs whitespace-nowrap">
+      未提供
+    </span>
+  );
+}
 
 export default function HomePage() {
   const [allShops, setAllShops] = useState<IShop[]>([]);
@@ -18,13 +55,12 @@ export default function HomePage() {
   const [inputPrice, setInputPrice] = useState("");
   const [inputSearchTerm, setInputSearchTerm] = useState("");
   const [inputMinRating, setInputMinRating] = useState("");
+  const [inputStatus, setInputStatus] = useState("");
 
   // Location Input State
   const [inputLocation, setInputLocation] = useState("");
-  const locationInputRef = useRef<HTMLInputElement>(null);
+  const [selectedPlaceId, setSelectedPlaceId] = useState<string | null>(null);
   const resultsHeaderRef = useRef<HTMLHeadingElement>(null);
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const autocompleteRef = useRef<any>(null);
 
   const [activeSearch, setActiveSearch] = useState({
     pref: "",
@@ -33,6 +69,7 @@ export default function HomePage() {
     price: "",
     term: "",
     minRating: "",
+    status: "",
     // Location Search State
     location: null as { lat: number; lng: number; address: string } | null,
   });
@@ -83,37 +120,6 @@ export default function HomePage() {
       });
     }
   }, [isDefaultView, isLoading, activeSearch]);
-
-  // Initialize Google Autocomplete
-  useEffect(() => {
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    if (!locationInputRef.current || !(window as any).google) return;
-
-    if (!autocompleteRef.current) {
-      autocompleteRef.current =
-        new // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        (window as any).google.maps.places.Autocomplete(
-          locationInputRef.current,
-          {
-            types: ["geocode", "establishment"],
-            componentRestrictions: { country: "jp" }, // Restrict prediction to Japan
-            fields: ["geometry", "formatted_address"],
-          }
-        );
-
-      autocompleteRef.current.addListener("place_changed", () => {
-        const place = autocompleteRef.current?.getPlace();
-        if (place && place.geometry && place.geometry.location) {
-          const lat = place.geometry.location.lat();
-          const lng = place.geometry.location.lng();
-          const address = place.formatted_address || place.name || "";
-
-          setInputLocation(address);
-          setPendingLocation({ lat, lng, address });
-        }
-      });
-    }
-  }, []);
 
   // -- Options (Derived from all data) --
   const { uniquePrefs, uniqueCities, uniqueCategories, uniquePrices } =
@@ -171,12 +177,18 @@ export default function HomePage() {
   // -- Filtering Logic (Using activeSearch) --
   const filteredShops = useMemo(() => {
     return allShops.filter((shop) => {
+      if (activeSearch.status === "current" && !shop.isCurrent) return false;
+      if (activeSearch.status === "past" && shop.isCurrent) return false;
+
       // 1. Location Logic: If location is active, strictly filter by distance availability?
       // Actually, we just need to ensure we can calc distance.
       // But the requirement says "Disable Pref/City/Name" if location is active.
       // So we IGNORE Pref/City/Name filters if activeSearch.location is present.
 
       if (activeSearch.location) {
+        // Without coordinates there is no distance to rank by
+        if (!shop.lat || !shop.lng) return false;
+
         // Only apply Category (if set), Price (if set), Term is disabled logic-wise per requirement,
         // but technically "Name" input is disabled in UI.
         // Also Rating.
@@ -263,14 +275,17 @@ export default function HomePage() {
       if (sortKey === "price") {
         const valA = parsePrice(a.price);
         const valB = parsePrice(b.price);
+        if (valA < 0 || valB < 0) return valB < 0 ? (valA < 0 ? 0 : -1) : 1;
         if (valA < valB) return sortOrder === "asc" ? -1 : 1;
         if (valA > valB) return sortOrder === "asc" ? 1 : -1;
         return 0;
       }
 
       // Normal Sort
-      let valA: string | number | undefined = a[key as keyof IShop];
-      let valB: string | number | undefined = b[key as keyof IShop];
+      let valA: string | number | undefined =
+        a[key as Exclude<keyof IShop, "isCurrent">];
+      let valB: string | number | undefined =
+        b[key as Exclude<keyof IShop, "isCurrent">];
 
       if (sortKey === "rating") {
         valA = a.rating;
@@ -278,6 +293,7 @@ export default function HomePage() {
       }
       if (valA === undefined) valA = "";
       if (valB === undefined) valB = "";
+      if (!valA || !valB) return !valB ? (!valA ? 0 : -1) : 1;
 
       if (valA < valB) return sortOrder === "asc" ? -1 : 1;
       if (valA > valB) return sortOrder === "asc" ? 1 : -1;
@@ -336,55 +352,28 @@ export default function HomePage() {
             return;
           }
         }
-        // Check if google is available
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        const google = (window as any).google;
-        if (!google) return;
 
-        // Reverse Geocode to get address string (optional, but good for UI)
-        const geocoder = new google.maps.Geocoder();
-        geocoder.geocode(
-          { location: { lat: latitude, lng: longitude } },
-          // eslint-disable-next-line @typescript-eslint/no-explicit-any
-          (results: any[], status: any) => {
-            setIsLoading(false);
-            let locData = null;
-
-            if (status === "OK" && results && results[0]) {
-              const address = results[0].formatted_address;
-              setInputLocation(address);
-              locData = { lat: latitude, lng: longitude, address };
-              setPendingLocation(locData);
-            } else {
-              // Fallback
-              const fallbackAddr = `目前位置 (${latitude.toFixed(4)}, ${longitude.toFixed(4)})`;
-              setInputLocation(fallbackAddr);
-              locData = {
-                lat: latitude,
-                lng: longitude,
-                address: "Current Location",
-              };
-              setPendingLocation(locData);
-            }
-
-            // Auto Search Execution
-            if (locData) {
-              setActiveSearch({
-                pref: inputPref,
-                city: inputCity,
-                category: inputCategory,
-                price: inputPrice,
-                term: inputSearchTerm,
-                minRating: inputMinRating,
-                location: locData,
-              });
-              setIsDefaultView(false);
-              setCurrentPage(1);
-              setSortKey("distance");
-              setSortOrder("asc");
-            }
-          }
-        );
+        // Coordinates are all the distance search needs, so this works without Google
+        const address = `目前位置 (${latitude.toFixed(4)}, ${longitude.toFixed(4)})`;
+        const location = { lat: latitude, lng: longitude, address };
+        setInputLocation(address);
+        setSelectedPlaceId(null);
+        setPendingLocation(location);
+        setActiveSearch({
+          pref: inputPref,
+          city: inputCity,
+          category: inputCategory,
+          price: inputPrice,
+          term: inputSearchTerm,
+          minRating: inputMinRating,
+          status: inputStatus,
+          location,
+        });
+        setIsDefaultView(false);
+        setCurrentPage(1);
+        setSortKey("distance");
+        setSortOrder("asc");
+        setIsLoading(false);
       },
       (err) => {
         setIsLoading(false);
@@ -405,43 +394,25 @@ export default function HomePage() {
         // User selected from list or didn't change text after selection
         loc = pendingLocation;
       } else {
-        // User typed manually and didn't select, or changed text. Try strict geocoding.
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        const google = (window as any).google;
-        if (google) {
-          const geocoder = new google.maps.Geocoder();
-          try {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            const result = await new Promise<any>((resolve, reject) => {
-              geocoder.geocode(
-                { address: inputLocation },
-                // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                (results: any[], status: any) => {
-                  if (status === "OK" && results && results[0]) {
-                    resolve(results[0]);
-                  } else {
-                    reject(status);
-                  }
-                }
-              );
-            });
-
-            if (result) {
-              const lat = result.geometry.location.lat();
-              const lng = result.geometry.location.lng();
-              loc = { lat, lng, address: result.formatted_address };
-              // Update UI with full formatted address? Maybe optional.
-              setInputLocation(result.formatted_address);
-              setPendingLocation(loc);
-            }
-          } catch (e) {
-            console.error("Geocoding failed", e);
-            // If failed, maybe we alert user? Or just search without location (but that ignores the input)
-            alert("找不到該地點，請嘗試更明確的地址");
-            setIsLoading(false);
-            return;
-          }
+        const result = await geocode(
+          selectedPlaceId
+            ? { placeId: selectedPlaceId }
+            : { address: inputLocation }
+        );
+        if (result.status !== "ok") {
+          alert(
+            result.status === "not_found"
+              ? "找不到該地點，請嘗試更明確的地址"
+              : "地點搜尋服務目前無法使用，請改用目前位置或都道府県篩選"
+          );
+          setIsLoading(false);
+          return;
         }
+        // Keep the wording the user picked; only normalize free text
+        const address = selectedPlaceId ? inputLocation : result.address;
+        loc = { lat: result.lat, lng: result.lng, address };
+        setInputLocation(address);
+        setPendingLocation(loc);
       }
     }
 
@@ -452,6 +423,7 @@ export default function HomePage() {
       price: inputPrice,
       term: inputSearchTerm,
       minRating: inputMinRating,
+      status: inputStatus,
       location: loc, // Commit location
     });
 
@@ -479,7 +451,9 @@ export default function HomePage() {
     setInputPrice("");
     setInputSearchTerm("");
     setInputMinRating("");
+    setInputStatus("");
     setInputLocation("");
+    setSelectedPlaceId(null);
     setPendingLocation(null);
 
     setActiveSearch({
@@ -489,6 +463,7 @@ export default function HomePage() {
       price: "",
       term: "",
       minRating: "",
+      status: "",
       location: null,
     });
 
@@ -545,15 +520,17 @@ export default function HomePage() {
                 </button>
               </div>
               <div className="mt-1 flex gap-2">
-                <input
-                  ref={locationInputRef}
-                  type="text"
-                  className="input input-bordered input-primary w-full"
-                  placeholder="輸入地址或地標 (例如: 東京駅、淺草寺)"
+                <LocationInput
                   value={inputLocation}
-                  onChange={(e) => {
-                    setInputLocation(e.target.value);
-                    // Reset pending location on any manual change to force re-geocode on search
+                  onChange={(value) => {
+                    setInputLocation(value);
+                    // Any manual edit invalidates the previously resolved place
+                    setSelectedPlaceId(null);
+                    setPendingLocation(null);
+                  }}
+                  onSelect={({ placeId, text }) => {
+                    setInputLocation(text);
+                    setSelectedPlaceId(placeId);
                     setPendingLocation(null);
                   }}
                 />
@@ -686,6 +663,23 @@ export default function HomePage() {
                 <option value="3.5">3.5+</option>
                 <option value="3.8">3.8+</option>
                 <option value="4.0">4.0+</option>
+              </select>
+            </div>
+
+            <div className="form-control">
+              <label className="label">
+                <span className="label-text text-sm font-semibold md:text-base">
+                  入選狀態
+                </span>
+              </label>
+              <select
+                className="select select-bordered select-primary mt-2 w-full"
+                value={inputStatus}
+                onChange={(e) => setInputStatus(e.target.value)}
+              >
+                <option value="">全部</option>
+                <option value="current">最新榜單</option>
+                <option value="past">曾入選</option>
               </select>
             </div>
 
@@ -898,23 +892,10 @@ export default function HomePage() {
                   (shop: IShop & { distance?: number }, idx) => (
                     <tr key={shop.url + idx} className="hover">
                       <td>
-                        {shop.thumbnailUrl ? (
-                          <div className="avatar">
-                            <div className="ring-base-300 relative h-12 w-12 rounded ring-1 ring-offset-1">
-                              <Image
-                                src={shop.thumbnailUrl}
-                                alt={shop.name}
-                                fill
-                                className="rounded object-cover"
-                                unoptimized
-                              />
-                            </div>
-                          </div>
-                        ) : (
-                          <div className="bg-base-200 text-base-content/30 flex h-12 w-12 items-center justify-center rounded text-xs">
-                            無圖片
-                          </div>
-                        )}
+                        <ShopThumbnail
+                          src={shop.thumbnailUrl}
+                          alt={shop.name}
+                        />
                       </td>
                       <td>
                         <div className="max-w-48 truncate text-base font-bold">
@@ -927,6 +908,11 @@ export default function HomePage() {
                             {shop.name}
                           </a>
                         </div>
+                        {!shop.isCurrent && (
+                          <span className="badge badge-neutral badge-soft badge-sm whitespace-nowrap">
+                            曾入選 {shop.awardYear}
+                          </span>
+                        )}
                         <div className="text-base-content/60 mt-0.5 max-w-48 text-xs">
                           {shop.address}
                         </div>
@@ -949,21 +935,27 @@ export default function HomePage() {
                       )}
 
                       <td className="whitespace-nowrap">{shop.prefecture}</td>
-                      <td className="whitespace-nowrap">{shop.city}</td>
+                      <td className="whitespace-nowrap">
+                        {shop.city || <NotProvided />}
+                      </td>
                       <td>
-                        <div className="flex items-baseline gap-1">
-                          <span className="text-amber-500">★</span>
-                          <span className="font-mono">{shop.rating}</span>
-                        </div>
+                        {shop.rating ? (
+                          <div className="flex items-baseline gap-1">
+                            <span className="text-amber-500">★</span>
+                            <span className="font-mono">{shop.rating}</span>
+                          </div>
+                        ) : (
+                          <NotProvided />
+                        )}
                       </td>
                       <td className="font-mono text-xs whitespace-nowrap">
-                        {shop.price || "-"}
+                        {shop.price || <NotProvided />}
                       </td>
                       <td
                         className="max-w-60 truncate text-xs"
                         title={shop.closedDay}
                       >
-                        {shop.closedDay || "-"}
+                        {shop.closedDay || <NotProvided />}
                       </td>
                     </tr>
                   )

@@ -59,6 +59,7 @@ export const CATEGORY_TRANSLATION_MAP: Record<
   ramen_west: { zh: "拉麵 (西日本)", jp: "ラーメン WEST" },
   ramen_hokkaido: { zh: "拉麵 (北海道)", jp: "ラーメン 北海道" },
   ramen_kanagawa: { zh: "拉麵 (神奈川)", jp: "ラーメン 神奈川" },
+  ramen_saitama: { zh: "拉麵 (埼玉)", jp: "ラーメン 埼玉" },
   ramen_aichi: { zh: "拉麵 (愛知)", jp: "ラーメン 愛知" },
   ramen_osaka: { zh: "拉麵 (大阪)", jp: "ラーメン 大阪" },
   soba: { zh: "蕎麥麵", jp: "そば" },
