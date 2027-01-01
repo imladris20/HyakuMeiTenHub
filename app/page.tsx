@@ -3,8 +3,36 @@
 import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { IoLocationSharp } from "react-icons/io5";
+import { geocodeAddress } from "../lib/geocode-client";
 import type { IShop } from "../lib/types";
 import icon from "./assets/icon.png";
+
+function ShopThumbnail({ src, alt }: { src: string; alt: string }) {
+  const [hasFailed, setHasFailed] = useState(false);
+
+  if (!src || hasFailed) {
+    return (
+      <div className="bg-base-200 text-base-content/30 flex h-12 w-12 items-center justify-center rounded text-xs">
+        無圖片
+      </div>
+    );
+  }
+
+  return (
+    <div className="avatar">
+      <div className="ring-base-300 relative h-12 w-12 rounded ring-1 ring-offset-1">
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          className="rounded object-cover"
+          unoptimized
+          onError={() => setHasFailed(true)}
+        />
+      </div>
+    </div>
+  );
+}
 
 export default function HomePage() {
   const [allShops, setAllShops] = useState<IShop[]>([]);
@@ -336,55 +364,26 @@ export default function HomePage() {
             return;
           }
         }
-        // Check if google is available
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        const google = (window as any).google;
-        if (!google) return;
 
-        // Reverse Geocode to get address string (optional, but good for UI)
-        const geocoder = new google.maps.Geocoder();
-        geocoder.geocode(
-          { location: { lat: latitude, lng: longitude } },
-          // eslint-disable-next-line @typescript-eslint/no-explicit-any
-          (results: any[], status: any) => {
-            setIsLoading(false);
-            let locData = null;
-
-            if (status === "OK" && results && results[0]) {
-              const address = results[0].formatted_address;
-              setInputLocation(address);
-              locData = { lat: latitude, lng: longitude, address };
-              setPendingLocation(locData);
-            } else {
-              // Fallback
-              const fallbackAddr = `目前位置 (${latitude.toFixed(4)}, ${longitude.toFixed(4)})`;
-              setInputLocation(fallbackAddr);
-              locData = {
-                lat: latitude,
-                lng: longitude,
-                address: "Current Location",
-              };
-              setPendingLocation(locData);
-            }
-
-            // Auto Search Execution
-            if (locData) {
-              setActiveSearch({
-                pref: inputPref,
-                city: inputCity,
-                category: inputCategory,
-                price: inputPrice,
-                term: inputSearchTerm,
-                minRating: inputMinRating,
-                location: locData,
-              });
-              setIsDefaultView(false);
-              setCurrentPage(1);
-              setSortKey("distance");
-              setSortOrder("asc");
-            }
-          }
-        );
+        // Coordinates are all the distance search needs, so this works without Google
+        const address = `目前位置 (${latitude.toFixed(4)}, ${longitude.toFixed(4)})`;
+        const location = { lat: latitude, lng: longitude, address };
+        setInputLocation(address);
+        setPendingLocation(location);
+        setActiveSearch({
+          pref: inputPref,
+          city: inputCity,
+          category: inputCategory,
+          price: inputPrice,
+          term: inputSearchTerm,
+          minRating: inputMinRating,
+          location,
+        });
+        setIsDefaultView(false);
+        setCurrentPage(1);
+        setSortKey("distance");
+        setSortOrder("asc");
+        setIsLoading(false);
       },
       (err) => {
         setIsLoading(false);
@@ -406,42 +405,19 @@ export default function HomePage() {
         loc = pendingLocation;
       } else {
         // User typed manually and didn't select, or changed text. Try strict geocoding.
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        const google = (window as any).google;
-        if (google) {
-          const geocoder = new google.maps.Geocoder();
-          try {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            const result = await new Promise<any>((resolve, reject) => {
-              geocoder.geocode(
-                { address: inputLocation },
-                // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                (results: any[], status: any) => {
-                  if (status === "OK" && results && results[0]) {
-                    resolve(results[0]);
-                  } else {
-                    reject(status);
-                  }
-                }
-              );
-            });
-
-            if (result) {
-              const lat = result.geometry.location.lat();
-              const lng = result.geometry.location.lng();
-              loc = { lat, lng, address: result.formatted_address };
-              // Update UI with full formatted address? Maybe optional.
-              setInputLocation(result.formatted_address);
-              setPendingLocation(loc);
-            }
-          } catch (e) {
-            console.error("Geocoding failed", e);
-            // If failed, maybe we alert user? Or just search without location (but that ignores the input)
-            alert("找不到該地點，請嘗試更明確的地址");
-            setIsLoading(false);
-            return;
-          }
+        const result = await geocodeAddress(inputLocation);
+        if (result.status !== "ok") {
+          alert(
+            result.status === "not_found"
+              ? "找不到該地點，請嘗試更明確的地址"
+              : "地點搜尋服務目前無法使用，請改用目前位置或都道府県篩選"
+          );
+          setIsLoading(false);
+          return;
         }
+        loc = { lat: result.lat, lng: result.lng, address: result.address };
+        setInputLocation(result.address);
+        setPendingLocation(loc);
       }
     }
 
@@ -898,23 +874,10 @@ export default function HomePage() {
                   (shop: IShop & { distance?: number }, idx) => (
                     <tr key={shop.url + idx} className="hover">
                       <td>
-                        {shop.thumbnailUrl ? (
-                          <div className="avatar">
-                            <div className="ring-base-300 relative h-12 w-12 rounded ring-1 ring-offset-1">
-                              <Image
-                                src={shop.thumbnailUrl}
-                                alt={shop.name}
-                                fill
-                                className="rounded object-cover"
-                                unoptimized
-                              />
-                            </div>
-                          </div>
-                        ) : (
-                          <div className="bg-base-200 text-base-content/30 flex h-12 w-12 items-center justify-center rounded text-xs">
-                            無圖片
-                          </div>
-                        )}
+                        <ShopThumbnail
+                          src={shop.thumbnailUrl}
+                          alt={shop.name}
+                        />
                       </td>
                       <td>
                         <div className="max-w-48 truncate text-base font-bold">
