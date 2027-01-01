@@ -46,6 +46,41 @@ function NotProvided() {
   );
 }
 
+function StarRating({ value }: { value: number | string }) {
+  return (
+    <div className="flex items-baseline gap-1">
+      <span className="text-amber-500">★</span>
+      <span className="font-mono">{value}</span>
+    </div>
+  );
+}
+
+// Keys are Tabelog's own wording; anything else is shown as is
+const STATUS_LABELS: Record<string, string> = {
+  閉店: "閉店",
+  移転: "已搬遷",
+  掲載保留: "暫停刊登",
+  休業: "休業中",
+};
+
+function StatusBadge({ status }: { status: string }) {
+  const color = status === "閉店" ? "badge-error" : "badge-warning";
+
+  // Solid on purpose: soft warning and error text is unreadable in this theme
+  return (
+    <span className={`badge ${color} badge-sm whitespace-nowrap`}>
+      {STATUS_LABELS[status] ?? status}
+    </span>
+  );
+}
+
+function getGoogleMapsLink({ googleMapUrl, name, address }: IShop) {
+  const query = encodeURIComponent(`${name} ${address}`);
+  return (
+    googleMapUrl || `https://www.google.com/maps/search/?api=1&query=${query}`
+  );
+}
+
 export default function HomePage() {
   const [allShops, setAllShops] = useState<IShop[]>([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -653,7 +688,7 @@ export default function HomePage() {
             <div className="form-control">
               <label className="label">
                 <span className="label-text text-sm font-semibold md:text-base">
-                  最低評分
+                  Tabelog 最低評分
                 </span>
               </label>
               <select
@@ -866,8 +901,21 @@ export default function HomePage() {
                     onClick={() => handleSort("rating")}
                   >
                     <div className="flex items-center gap-1">
-                      評分
+                      Tabelog 評分
                       {sortKey === "rating" && (
+                        <span className="text-xs">
+                          {sortOrder === "asc" ? "▲" : "▼"}
+                        </span>
+                      )}
+                    </div>
+                  </th>
+                  <th
+                    className="hover:bg-base-300 cursor-pointer whitespace-nowrap"
+                    onClick={() => handleSort("googleMapRating")}
+                  >
+                    <div className="flex items-center gap-1">
+                      Google 評分
+                      {sortKey === "googleMapRating" && (
                         <span className="text-xs">
                           {sortOrder === "asc" ? "▲" : "▼"}
                         </span>
@@ -911,14 +959,31 @@ export default function HomePage() {
                             {shop.name}
                           </a>
                         </div>
-                        {!shop.isCurrent && (
-                          <span className="badge badge-neutral badge-soft badge-sm whitespace-nowrap">
-                            曾入選 {shop.awardYear}
-                          </span>
+                        {(!shop.isCurrent || shop.tabelogStatus) && (
+                          <div className="flex max-w-48 flex-wrap gap-1">
+                            {!shop.isCurrent && (
+                              <span className="badge badge-neutral badge-soft badge-sm whitespace-nowrap">
+                                曾入選 {shop.awardYear}
+                              </span>
+                            )}
+                            {shop.tabelogStatus && (
+                              <StatusBadge status={shop.tabelogStatus} />
+                            )}
+                          </div>
                         )}
-                        <div className="text-base-content/60 mt-0.5 max-w-48 text-xs">
-                          {shop.address}
-                        </div>
+                        <a
+                          href={getGoogleMapsLink(shop)}
+                          target="_blank"
+                          rel="noreferrer"
+                          aria-label={`在 Google 地圖開啟 ${shop.name}`}
+                          className="text-base-content/60 hover:text-primary mt-0.5 flex w-fit max-w-48 gap-1 text-xs hover:underline"
+                        >
+                          <IoLocationSharp
+                            aria-hidden
+                            className="mt-0.5 shrink-0"
+                          />
+                          <span>{shop.address}</span>
+                        </a>
                       </td>
                       <td>
                         <span className="badge badge-ghost badge-sm whitespace-nowrap">
@@ -943,10 +1008,14 @@ export default function HomePage() {
                       </td>
                       <td>
                         {shop.rating ? (
-                          <div className="flex items-baseline gap-1">
-                            <span className="text-amber-500">★</span>
-                            <span className="font-mono">{shop.rating}</span>
-                          </div>
+                          <StarRating value={shop.rating} />
+                        ) : (
+                          <NotProvided />
+                        )}
+                      </td>
+                      <td>
+                        {shop.googleMapRating ? (
+                          <StarRating value={shop.googleMapRating.toFixed(1)} />
                         ) : (
                           <NotProvided />
                         )}
@@ -955,7 +1024,7 @@ export default function HomePage() {
                         {shop.price || <NotProvided />}
                       </td>
                       <td
-                        className="max-w-60 truncate text-xs"
+                        className="max-w-28 truncate text-xs"
                         title={shop.closedDay}
                       >
                         {shop.closedDay || <NotProvided />}
