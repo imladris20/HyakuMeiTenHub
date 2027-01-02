@@ -18,10 +18,18 @@ import {
 import type { IShop } from "../lib/types";
 import icon from "./assets/icon.png";
 import { LocationInput } from "./location-input";
-import { ShopCards, ShopTable, SortControl } from "./shop-results";
+import {
+  ShopCards,
+  ShopTable,
+  SortControl,
+  formatDistance,
+} from "./shop-results";
 
-// Shops listed for a location search and on the landing view
+// Most shops listed for a location search and on the landing view
 const TOP_COUNT = 50;
+
+const RADIUS_OPTIONS_KM = [1, 3, 5, 10, 20];
+const DEFAULT_RADIUS_KM = 1;
 
 /** Straight-line distance in km (haversine). */
 function calculateDistance(
@@ -59,6 +67,7 @@ export default function HomePage() {
 
   // Location Input State
   const [inputLocation, setInputLocation] = useState("");
+  const [inputRadius, setInputRadius] = useState(DEFAULT_RADIUS_KM);
   const [selectedPlaceId, setSelectedPlaceId] = useState<string | null>(null);
   const resultsHeaderRef = useRef<HTMLHeadingElement>(null);
 
@@ -73,6 +82,7 @@ export default function HomePage() {
     status: "",
     // Location Search State
     location: null as { lat: number; lng: number; address: string } | null,
+    radiusKm: DEFAULT_RADIUS_KM,
   });
 
   // Pending Location for Autocomplete/My Location before search execution
@@ -177,31 +187,38 @@ export default function HomePage() {
   }, [allShops, activeSearch]);
 
   // -- Sorting & Slicing Logic --
-  // Which shops are listed, in their natural order. Re-sorting only rearranges
-  // these, so the closest shops stay the closest ones whatever the sort key.
-  const listedShops = useMemo<ListedShop[]>(() => {
+  // Every match from near to far, before the search radius is applied
+  const shopsByDistance = useMemo<ListedShop[]>(() => {
     const { location } = activeSearch;
-    if (location) {
-      const withDistance = filteredShops.map((shop) => ({
-        ...shop,
-        distance: calculateDistance(
-          location.lat,
-          location.lng,
-          shop.lat!,
-          shop.lng!
-        ),
-      }));
-      return sortShops(withDistance, "distance", "asc").slice(0, TOP_COUNT);
-    }
+    if (!location) return [];
+    const withDistance = filteredShops.map((shop) => ({
+      ...shop,
+      distance: calculateDistance(
+        location.lat,
+        location.lng,
+        shop.lat!,
+        shop.lng!
+      ),
+    }));
+    return sortShops(withDistance, "distance", "asc");
+  }, [filteredShops, activeSearch]);
 
+  // What the sort applies to: everything within the radius, or the top rated
+  // shops on the landing view, which stay the same ones whatever the sort key
+  const sortableShops = useMemo<ListedShop[]>(() => {
+    if (activeSearch.location) {
+      return shopsByDistance.filter(
+        ({ distance }) => distance! <= activeSearch.radiusKm
+      );
+    }
     const byRating = sortShops(filteredShops, "rating", "desc");
     return isDefaultView ? byRating.slice(0, TOP_COUNT) : byRating;
-  }, [filteredShops, isDefaultView, activeSearch]);
+  }, [shopsByDistance, filteredShops, isDefaultView, activeSearch]);
 
-  const displayShops = useMemo(
-    () => sortShops(listedShops, sortKey, sortOrder),
-    [listedShops, sortKey, sortOrder]
-  );
+  const displayShops = useMemo(() => {
+    const sorted = sortShops(sortableShops, sortKey, sortOrder);
+    return activeSearch.location ? sorted.slice(0, TOP_COUNT) : sorted;
+  }, [sortableShops, sortKey, sortOrder, activeSearch.location]);
 
   // Pagination
   const totalPages = Math.ceil(displayShops.length / pageSize);
@@ -265,6 +282,7 @@ export default function HomePage() {
           minGoogleRating: inputMinGoogleRating,
           status: inputStatus,
           location,
+          radiusKm: inputRadius,
         });
         setIsDefaultView(false);
         setCurrentPage(1);
@@ -323,6 +341,7 @@ export default function HomePage() {
       minGoogleRating: inputMinGoogleRating,
       status: inputStatus,
       location: loc, // Commit location
+      radiusKm: inputRadius,
     });
 
     // 2. Disable default view
@@ -352,6 +371,7 @@ export default function HomePage() {
     setInputMinGoogleRating("");
     setInputStatus("");
     setInputLocation("");
+    setInputRadius(DEFAULT_RADIUS_KM);
     setSelectedPlaceId(null);
     setPendingLocation(null);
 
@@ -365,6 +385,7 @@ export default function HomePage() {
       minGoogleRating: "",
       status: "",
       location: null,
+      radiusKm: DEFAULT_RADIUS_KM,
     });
 
     setIsDefaultView(true);
@@ -374,6 +395,21 @@ export default function HomePage() {
   };
 
   const hasDistance = activeSearch.location !== null;
+  const nearest = shopsByDistance.at(0);
+
+  const getHeading = () => {
+    if (!hasDistance) return `搜尋結果: ${displayShops.length} 筆`;
+    const total = `📍 ${activeSearch.radiusKm} 公里內共 ${sortableShops.length} 間`;
+    return sortableShops.length > TOP_COUNT
+      ? `${total}，列出前 ${TOP_COUNT} 間`
+      : total;
+  };
+
+  const getEmptyMessage = () => {
+    if (!hasDistance || !nearest) return "沒有符合條件的店家";
+    const canWiden = RADIUS_OPTIONS_KM.some((km) => km >= nearest.distance!);
+    return `${activeSearch.radiusKm} 公里內沒有符合條件的店家，最近的一間在 ${formatDistance(nearest.distance)} 外${canWiden ? "，可以把搜尋範圍調大" : ""}`;
+  };
 
   // Disable logic
   const isLocationActive = !!inputLocation; // UI state controls disabled inputs
@@ -405,8 +441,8 @@ export default function HomePage() {
       <div className="card bg-base-100 xs:mb-8 mb-6 shadow-md">
         <div className="card-body xs:p-5 p-4 sm:p-6">
           {/* Location Search Row */}
-          <div className="xs:mb-4 mb-2 grid grid-cols-1 gap-4 md:grid-cols-12">
-            <div className="form-control md:col-span-9">
+          <div className="xs:mb-4 mb-2 grid grid-cols-1 gap-4 sm:grid-cols-12">
+            <div className="form-control sm:col-span-9">
               <div className="label">
                 <p className="label-text xs:text-[clamp(13px,3.6vw,14px)] text-[13px] font-semibold text-wrap sm:text-base">
                   輸入地點以查看附近或按按鈕帶入目前位置
@@ -435,6 +471,26 @@ export default function HomePage() {
                   }}
                 />
               </div>
+            </div>
+
+            <div className="form-control flex flex-col justify-end sm:col-span-3">
+              <label className="label" htmlFor="search-radius">
+                <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
+                  搜尋範圍
+                </span>
+              </label>
+              <select
+                id="search-radius"
+                className="select select-bordered select-primary xs:mt-2 mt-1 w-full sm:mt-1"
+                value={inputRadius}
+                onChange={(e) => setInputRadius(Number(e.target.value))}
+              >
+                {RADIUS_OPTIONS_KM.map((km) => (
+                  <option key={km} value={km}>
+                    {km} 公里內
+                  </option>
+                ))}
+              </select>
             </div>
           </div>
 
@@ -662,11 +718,7 @@ export default function HomePage() {
                   精選 Top 50
                 </span>
               ) : (
-                <>
-                  {activeSearch.location
-                    ? `📍 附近搜尋結果 (最近 ${displayShops.length} 間)`
-                    : `搜尋結果: ${displayShops.length} 筆`}
-                </>
+                getHeading()
               )}
             </h2>
 
@@ -718,7 +770,7 @@ export default function HomePage() {
 
           {displayShops.length === 0 ? (
             <div className="bg-base-100 border-base-200 text-base-content/70 rounded-lg border p-8 text-center shadow">
-              沒有符合條件的店家
+              {getEmptyMessage()}
             </div>
           ) : (
             <>

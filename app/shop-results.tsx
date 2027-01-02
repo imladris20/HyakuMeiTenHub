@@ -151,7 +151,7 @@ function getGoogleMapsLink({ googleMapUrl, name, address }: IShop) {
   );
 }
 
-function formatDistance(distance?: number) {
+export function formatDistance(distance?: number) {
   if (distance === undefined) return "-";
   return distance < 1
     ? `${(distance * 1000).toFixed(0)}m`
