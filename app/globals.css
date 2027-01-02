@@ -2,3 +2,16 @@
 @plugin "daisyui" {
   themes: "winter";
 }
+
+/*
+ * Screen sizes, narrowest first:
+ *   up to 360px    small phones    compact cards (unprefixed classes)
+ *   361px - 640px  phones          cards (xs)
+ *   641px - 767px  large phones    roomy cards (sm)
+ *   768px and up   tablets, desktop  table (md, lg)
+ * Nothing may scroll sideways from 320px up.
+ */
+@theme {
+  --breakpoint-xs: 22.5625rem; /* 361px */
+  --breakpoint-sm: 40.0625rem; /* 641px */
+}
