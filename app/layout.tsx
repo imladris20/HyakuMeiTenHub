@@ -15,7 +15,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="zh-Hant" data-theme="winter">
-      <body className="bg-base-200 text-base-content min-h-screen">
+      <body className="bg-base-200 text-base-content min-h-screen min-w-80">
         {children}
       </body>
     </html>

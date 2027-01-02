@@ -7,78 +7,39 @@ import Image from "next/image";
 import { IoLocationSharp } from "react-icons/io5";
 
 import { geocode } from "../lib/google-maps";
+import {
+  type ListedShop,
+  type SortKey,
+  type SortOrder,
+  getInitialOrder,
+  parsePrice,
+  sortShops,
+} from "../lib/shop-sort";
 import type { IShop } from "../lib/types";
 import icon from "./assets/icon.png";
 import { LocationInput } from "./location-input";
+import { ShopCards, ShopTable, SortControl } from "./shop-results";
 
-function ShopThumbnail({ src, alt }: { src: string; alt: string }) {
-  const [hasFailed, setHasFailed] = useState(false);
+// Shops listed for a location search and on the landing view
+const TOP_COUNT = 50;
 
-  if (!src || hasFailed) {
-    return (
-      <div className="bg-base-200 text-base-content/30 flex h-12 w-12 items-center justify-center rounded text-xs">
-        無圖片
-      </div>
-    );
-  }
-
-  return (
-    <div className="avatar">
-      <div className="ring-base-300 relative h-12 w-12 rounded ring-1 ring-offset-1">
-        <Image
-          src={src}
-          alt={alt}
-          fill
-          className="rounded object-cover"
-          unoptimized
-          onError={() => setHasFailed(true)}
-        />
-      </div>
-    </div>
-  );
-}
-
-function NotProvided() {
-  return (
-    <span className="text-base-content/40 font-sans text-xs whitespace-nowrap">
-      未提供
-    </span>
-  );
-}
-
-function StarRating({ value }: { value: number | string }) {
-  return (
-    <div className="flex items-baseline gap-1">
-      <span className="text-amber-500">★</span>
-      <span className="font-mono">{value}</span>
-    </div>
-  );
-}
-
-// Keys are Tabelog's own wording; anything else is shown as is
-const STATUS_LABELS: Record<string, string> = {
-  閉店: "閉店",
-  移転: "已搬遷",
-  掲載保留: "暫停刊登",
-  休業: "休業中",
-};
-
-function StatusBadge({ status }: { status: string }) {
-  const color = status === "閉店" ? "badge-error" : "badge-warning";
-
-  // Solid on purpose: soft warning and error text is unreadable in this theme
-  return (
-    <span className={`badge ${color} badge-sm whitespace-nowrap`}>
-      {STATUS_LABELS[status] ?? status}
-    </span>
-  );
-}
-
-function getGoogleMapsLink({ googleMapUrl, name, address }: IShop) {
-  const query = encodeURIComponent(`${name} ${address}`);
-  return (
-    googleMapUrl || `https://www.google.com/maps/search/?api=1&query=${query}`
-  );
+/** Straight-line distance in km (haversine). */
+function calculateDistance(
+  lat1: number,
+  lng1: number,
+  lat2: number,
+  lng2: number
+) {
+  const R = 6371; // km
+  const dLat = ((lat2 - lat1) * Math.PI) / 180;
+  const dLng = ((lng2 - lng1) * Math.PI) / 180;
+  const a =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos((lat1 * Math.PI) / 180) *
+      Math.cos((lat2 * Math.PI) / 180) *
+      Math.sin(dLng / 2) *
+      Math.sin(dLng / 2);
+  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
 export default function HomePage() {
@@ -93,6 +54,7 @@ export default function HomePage() {
   const [inputPrice, setInputPrice] = useState("");
   const [inputSearchTerm, setInputSearchTerm] = useState("");
   const [inputMinRating, setInputMinRating] = useState("");
+  const [inputMinGoogleRating, setInputMinGoogleRating] = useState("");
   const [inputStatus, setInputStatus] = useState("");
 
   // Location Input State
@@ -107,6 +69,7 @@ export default function HomePage() {
     price: "",
     term: "",
     minRating: "",
+    minGoogleRating: "",
     status: "",
     // Location Search State
     location: null as { lat: number; lng: number; address: string } | null,
@@ -124,8 +87,8 @@ export default function HomePage() {
   // Pagination & Sort
   const [pageSize, setPageSize] = useState(50);
   const [currentPage, setCurrentPage] = useState(1);
-  const [sortKey, setSortKey] = useState<keyof IShop | "distance">("rating");
-  const [sortOrder, setSortOrder] = useState<"asc" | "desc">("desc");
+  const [sortKey, setSortKey] = useState<SortKey>("rating");
+  const [sortOrder, setSortOrder] = useState<SortOrder>("desc");
 
   // Load Data
   useEffect(() => {
@@ -174,177 +137,71 @@ export default function HomePage() {
         if (s.price) prices.add(s.price);
       });
 
-      const parsePrice = (p: string) => {
-        if (!p) return -1;
-        if (p.startsWith("～")) return 0;
-        const clean = p.replace(/[￥,]/g, "");
-        const match = clean.match(/(\d+)/);
-        return match ? parseInt(match[0], 10) : -1;
-      };
-
       return {
         uniquePrefs: Array.from(prefs).sort(),
         uniqueCities: Array.from(cities).sort(),
         uniqueCategories: Array.from(cats).sort(),
         uniquePrices: Array.from(prices).sort(
-          (a, b) => parsePrice(a) - parsePrice(b)
+          (a, b) => (parsePrice(a) ?? 0) - (parsePrice(b) ?? 0)
         ),
       };
     }, [allShops]);
 
-  // -- Distance Calculation Support --
-  const calculateDistance = (
-    lat1: number,
-    lng1: number,
-    lat2: number,
-    lng2: number
-  ) => {
-    const R = 6371; // km
-    const dLat = ((lat2 - lat1) * Math.PI) / 180;
-    const dLng = ((lng2 - lng1) * Math.PI) / 180;
-    const a =
-      Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-      Math.cos((lat1 * Math.PI) / 180) *
-        Math.cos((lat2 * Math.PI) / 180) *
-        Math.sin(dLng / 2) *
-        Math.sin(dLng / 2);
-    const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-    return R * c;
-  };
-
   // -- Filtering Logic (Using activeSearch) --
   const filteredShops = useMemo(() => {
+    const minRating = Number(activeSearch.minRating);
+    const minGoogleRating = Number(activeSearch.minGoogleRating);
+
     return allShops.filter((shop) => {
       if (activeSearch.status === "current" && !shop.isCurrent) return false;
       if (activeSearch.status === "past" && shop.isCurrent) return false;
-
-      // 1. Location Logic: If location is active, strictly filter by distance availability?
-      // Actually, we just need to ensure we can calc distance.
-      // But the requirement says "Disable Pref/City/Name" if location is active.
-      // So we IGNORE Pref/City/Name filters if activeSearch.location is present.
-
-      if (activeSearch.location) {
-        // Without coordinates there is no distance to rank by
-        if (!shop.lat || !shop.lng) return false;
-
-        // Only apply Category (if set), Price (if set), Term is disabled logic-wise per requirement,
-        // but technically "Name" input is disabled in UI.
-        // Also Rating.
-
-        if (activeSearch.category && shop.category !== activeSearch.category)
-          return false;
-        if (activeSearch.price && !shop.price?.includes(activeSearch.price))
-          return false;
-        if (activeSearch.minRating) {
-          const r = shop.rating;
-          if (r < parseFloat(activeSearch.minRating)) return false;
-        }
-
-        // We do NOT filter by Pref/City/Term when Location is active.
-        return true;
-      }
-
-      // Normal Logic
-      if (activeSearch.pref && shop.prefecture !== activeSearch.pref)
-        return false;
-      if (activeSearch.city && shop.city !== activeSearch.city) return false;
       if (activeSearch.category && shop.category !== activeSearch.category)
         return false;
       if (activeSearch.price && !shop.price?.includes(activeSearch.price))
         return false;
+      if (shop.rating < minRating) return false;
+      // Shops Google has no rating for cannot meet a minimum
+      if ((shop.googleMapRating ?? 0) < minGoogleRating) return false;
+
+      // The inputs below are disabled during a location search, which instead
+      // needs coordinates to rank by
+      if (activeSearch.location) return Boolean(shop.lat && shop.lng);
+
+      if (activeSearch.pref && shop.prefecture !== activeSearch.pref)
+        return false;
+      if (activeSearch.city && shop.city !== activeSearch.city) return false;
       if (activeSearch.term && !shop.name.includes(activeSearch.term))
         return false;
-
-      if (activeSearch.minRating) {
-        const r = shop.rating;
-        if (r < parseFloat(activeSearch.minRating)) return false;
-      }
       return true;
     });
   }, [allShops, activeSearch]);
 
   // -- Sorting & Slicing Logic --
-  const displayShops = useMemo(() => {
-    // If Location is active, calculate distances and attach to objects for sorting
-    // We create a shallow copy with distance if needed
-    let final: (IShop & { distance?: number })[] = [...filteredShops];
-
-    const parsePrice = (p: string | undefined) => {
-      if (!p || p === "-") return -1;
-      if (p.startsWith("～")) return 0;
-      const clean = p.replace(/[￥,]/g, "");
-      const match = clean.match(/(\d+)/);
-      return match ? parseInt(match[0], 10) : -1;
-    };
-
-    if (activeSearch.location) {
-      // Calculate all distances
-      final = final.map((shop) => {
-        let dist = 99999;
-        if (shop.lat && shop.lng && activeSearch.location) {
-          dist = calculateDistance(
-            activeSearch.location.lat,
-            activeSearch.location.lng,
-            shop.lat,
-            shop.lng
-          );
-        }
-        return { ...shop, distance: dist };
-      });
-
-      // Always sort by distance ASC if Location is active
-      // Requirement: "Give closest 50"
-      final.sort((a, b) => (a.distance || 99999) - (b.distance || 99999));
-
-      // Only top 50
-      return final.slice(0, 50);
+  // Which shops are listed, in their natural order. Re-sorting only rearranges
+  // these, so the closest shops stay the closest ones whatever the sort key.
+  const listedShops = useMemo<ListedShop[]>(() => {
+    const { location } = activeSearch;
+    if (location) {
+      const withDistance = filteredShops.map((shop) => ({
+        ...shop,
+        distance: calculateDistance(
+          location.lat,
+          location.lng,
+          shop.lat!,
+          shop.lng!
+        ),
+      }));
+      return sortShops(withDistance, "distance", "asc").slice(0, TOP_COUNT);
     }
 
-    // Normal Sort
-    final.sort((a, b) => {
-      const key = sortKey;
+    const byRating = sortShops(filteredShops, "rating", "desc");
+    return isDefaultView ? byRating.slice(0, TOP_COUNT) : byRating;
+  }, [filteredShops, isDefaultView, activeSearch]);
 
-      if (key === "distance") {
-        // Should not happen in normal mode, but fallback
-        return 0;
-      }
-
-      // Price Sort
-      if (sortKey === "price") {
-        const valA = parsePrice(a.price);
-        const valB = parsePrice(b.price);
-        if (valA < 0 || valB < 0) return valB < 0 ? (valA < 0 ? 0 : -1) : 1;
-        if (valA < valB) return sortOrder === "asc" ? -1 : 1;
-        if (valA > valB) return sortOrder === "asc" ? 1 : -1;
-        return 0;
-      }
-
-      // Normal Sort
-      let valA: string | number | undefined =
-        a[key as Exclude<keyof IShop, "isCurrent">];
-      let valB: string | number | undefined =
-        b[key as Exclude<keyof IShop, "isCurrent">];
-
-      if (sortKey === "rating") {
-        valA = a.rating;
-        valB = b.rating;
-      }
-      if (valA === undefined) valA = "";
-      if (valB === undefined) valB = "";
-      if (!valA || !valB) return !valB ? (!valA ? 0 : -1) : 1;
-
-      if (valA < valB) return sortOrder === "asc" ? -1 : 1;
-      if (valA > valB) return sortOrder === "asc" ? 1 : -1;
-      return 0;
-    });
-
-    // Special Rule: Default View -> Top 50 Only
-    if (isDefaultView) {
-      return final.slice(0, 50);
-    }
-
-    return final;
-  }, [filteredShops, sortKey, sortOrder, isDefaultView, activeSearch.location]);
+  const displayShops = useMemo(
+    () => sortShops(listedShops, sortKey, sortOrder),
+    [listedShops, sortKey, sortOrder]
+  );
 
   // Pagination
   const totalPages = Math.ceil(displayShops.length / pageSize);
@@ -354,13 +211,14 @@ export default function HomePage() {
   );
 
   // -- Handlers --
-  const handleSort = (key: keyof IShop | "distance") => {
+  const handleSort = (key: SortKey) => {
     if (sortKey === key) {
       setSortOrder((prev) => (prev === "asc" ? "desc" : "asc"));
     } else {
       setSortKey(key);
-      setSortOrder(key === "distance" ? "asc" : "desc");
+      setSortOrder(getInitialOrder(key));
     }
+    setCurrentPage(1);
   };
 
   const handleUseMyLocation = () => {
@@ -404,6 +262,7 @@ export default function HomePage() {
           price: inputPrice,
           term: inputSearchTerm,
           minRating: inputMinRating,
+          minGoogleRating: inputMinGoogleRating,
           status: inputStatus,
           location,
         });
@@ -461,6 +320,7 @@ export default function HomePage() {
       price: inputPrice,
       term: inputSearchTerm,
       minRating: inputMinRating,
+      minGoogleRating: inputMinGoogleRating,
       status: inputStatus,
       location: loc, // Commit location
     });
@@ -489,6 +349,7 @@ export default function HomePage() {
     setInputPrice("");
     setInputSearchTerm("");
     setInputMinRating("");
+    setInputMinGoogleRating("");
     setInputStatus("");
     setInputLocation("");
     setSelectedPlaceId(null);
@@ -501,6 +362,7 @@ export default function HomePage() {
       price: "",
       term: "",
       minRating: "",
+      minGoogleRating: "",
       status: "",
       location: null,
     });
@@ -511,42 +373,42 @@ export default function HomePage() {
     setCurrentPage(1);
   };
 
+  const hasDistance = activeSearch.location !== null;
+
   // Disable logic
   const isLocationActive = !!inputLocation; // UI state controls disabled inputs
 
   return (
-    <main className="container mx-auto max-w-7xl px-4 py-8">
-      <div className="mb-6 flex flex-col items-center gap-4 md:flex-row">
+    <main className="xs:px-4 xs:py-6 mx-auto max-w-7xl px-3 py-5 sm:px-6 sm:py-8 md:px-4">
+      <div className="xs:mb-6 xs:gap-4 mb-4 flex flex-col items-center gap-3 sm:flex-row">
         <Image
           src={icon}
           alt="Tabelog 百名店"
           width={128}
           height={80}
-          className="rounded-lg shadow-sm"
+          className="xs:w-32 w-24 rounded-lg shadow-sm"
         />
-        <div className="flex flex-col gap-2">
+        <div className="xs:gap-2 flex flex-col gap-1">
           <div className="flex flex-col gap-1 md:flex-row">
-            <h1 className="text-2xl font-bold min-[360px]:text-3xl">
-              HyakuMeiTenHub
-            </h1>
-            <h1 className="text-2xl font-bold min-[360px]:text-3xl">
+            <h1 className="xs:text-3xl text-2xl font-bold">HyakuMeiTenHub</h1>
+            <h1 className="xs:text-3xl text-2xl font-bold">
               食べログ 百名店查詢器
             </h1>
           </div>
-          <p className="text-base-content/70 text-base">
+          <p className="text-base-content/70 xs:text-base text-sm">
             搜尋餐廳從未如此輕鬆！
           </p>
         </div>
       </div>
 
       {/* Control Panel */}
-      <div className="card bg-base-100 mb-8 shadow-md">
-        <div className="card-body">
+      <div className="card bg-base-100 xs:mb-8 mb-6 shadow-md">
+        <div className="card-body xs:p-5 p-4 sm:p-6">
           {/* Location Search Row */}
-          <div className="mb-4 grid grid-cols-1 gap-4 md:grid-cols-12">
+          <div className="xs:mb-4 mb-2 grid grid-cols-1 gap-4 md:grid-cols-12">
             <div className="form-control md:col-span-9">
               <div className="label">
-                <p className="label-text text-sm font-semibold text-wrap md:text-base">
+                <p className="label-text xs:text-[clamp(13px,3.6vw,14px)] text-[13px] font-semibold text-wrap sm:text-base">
                   輸入地點以查看附近或按按鈕帶入目前位置
                 </p>
                 <button
@@ -576,16 +438,16 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
-            <div className="form-control col-span-1 md:col-span-2 lg:col-span-4">
+          <div className="xs:gap-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="form-control col-span-1 sm:col-span-2 lg:col-span-4">
               <label className="label">
-                <span className="label-text text-sm font-semibold md:text-base">
+                <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
                   店名
                 </span>
               </label>
               <input
                 type="text"
-                className="input input-bordered input-primary mt-2 w-full focus:outline-offset-2"
+                className="input input-bordered input-primary xs:mt-2 mt-1 w-full focus:outline-offset-2"
                 value={inputSearchTerm}
                 onChange={(e) => setInputSearchTerm(e.target.value)}
                 disabled={isLocationActive} // Disabled when location is active
@@ -597,12 +459,12 @@ export default function HomePage() {
 
             <div className="form-control">
               <label className="label">
-                <span className="label-text text-sm font-semibold md:text-base">
+                <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
                   都道府県
                 </span>
               </label>
               <select
-                className="select select-bordered select-primary mt-2 w-full"
+                className="select select-bordered select-primary xs:mt-2 mt-1 w-full"
                 value={inputPref}
                 onChange={(e) => setInputPref(e.target.value)}
                 disabled={isLocationActive} // Disabled
@@ -618,12 +480,12 @@ export default function HomePage() {
 
             <div className="form-control">
               <label className="label">
-                <span className="label-text text-sm font-semibold md:text-base">
+                <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
                   市町村区
                 </span>
               </label>
               <select
-                className="select select-bordered select-primary mt-2 w-full"
+                className="select select-bordered select-primary xs:mt-2 mt-1 w-full"
                 value={inputCity}
                 onChange={(e) => setInputCity(e.target.value)}
                 disabled={!inputPref || isLocationActive} // Disabled
@@ -647,12 +509,12 @@ export default function HomePage() {
 
             <div className="form-control">
               <label className="label">
-                <span className="label-text text-sm font-semibold md:text-base">
+                <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
                   類別
                 </span>
               </label>
               <select
-                className="select select-bordered select-primary mt-2 w-full"
+                className="select select-bordered select-primary xs:mt-2 mt-1 w-full"
                 value={inputCategory}
                 onChange={(e) => setInputCategory(e.target.value)}
               >
@@ -667,12 +529,12 @@ export default function HomePage() {
 
             <div className="form-control">
               <label className="label">
-                <span className="label-text text-sm font-semibold md:text-base">
+                <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
                   價格區間
                 </span>
               </label>
               <select
-                className="select select-bordered select-primary mt-2 w-full"
+                className="select select-bordered select-primary xs:mt-2 mt-1 w-full"
                 value={inputPrice}
                 onChange={(e) => setInputPrice(e.target.value)}
               >
@@ -685,33 +547,55 @@ export default function HomePage() {
               </select>
             </div>
 
-            <div className="form-control">
-              <label className="label">
-                <span className="label-text text-sm font-semibold md:text-base">
-                  Tabelog 最低評分
-                </span>
-              </label>
-              <select
-                className="select select-bordered select-primary mt-2 w-full"
-                value={inputMinRating}
-                onChange={(e) => setInputMinRating(e.target.value)}
-              >
-                <option value="">不限</option>
-                <option value="3.0">3.0+</option>
-                <option value="3.5">3.5+</option>
-                <option value="3.8">3.8+</option>
-                <option value="4.0">4.0+</option>
-              </select>
+            {/* Side by side on phones to keep the form short */}
+            <div className="xs:gap-4 grid grid-cols-2 gap-3 sm:contents">
+              <div className="form-control">
+                <label className="label">
+                  <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
+                    Tabelog 最低評分
+                  </span>
+                </label>
+                <select
+                  className="select select-bordered select-primary xs:mt-2 mt-1 w-full"
+                  value={inputMinRating}
+                  onChange={(e) => setInputMinRating(e.target.value)}
+                >
+                  <option value="">不限</option>
+                  <option value="3.0">3.0+</option>
+                  <option value="3.5">3.5+</option>
+                  <option value="3.8">3.8+</option>
+                  <option value="4.0">4.0+</option>
+                </select>
+              </div>
+
+              <div className="form-control">
+                <label className="label">
+                  <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
+                    Google 最低評分
+                  </span>
+                </label>
+                <select
+                  className="select select-bordered select-primary xs:mt-2 mt-1 w-full"
+                  value={inputMinGoogleRating}
+                  onChange={(e) => setInputMinGoogleRating(e.target.value)}
+                >
+                  <option value="">不限</option>
+                  <option value="3.5">3.5+</option>
+                  <option value="4.0">4.0+</option>
+                  <option value="4.3">4.3+</option>
+                  <option value="4.5">4.5+</option>
+                </select>
+              </div>
             </div>
 
             <div className="form-control">
               <label className="label">
-                <span className="label-text text-sm font-semibold md:text-base">
+                <span className="label-text xs:text-sm text-[13px] font-semibold sm:text-base">
                   入選狀態
                 </span>
               </label>
               <select
-                className="select select-bordered select-primary mt-2 w-full"
+                className="select select-bordered select-primary xs:mt-2 mt-1 w-full"
                 value={inputStatus}
                 onChange={(e) => setInputStatus(e.target.value)}
               >
@@ -721,7 +605,7 @@ export default function HomePage() {
               </select>
             </div>
 
-            <div className="col-span-1 mt-2 md:col-span-2 lg:col-span-4">
+            <div className="col-span-1 mt-2 sm:col-span-2 lg:col-span-4">
               <p className="text-base-content/70 text-sm">
                 以日本知名食記網站
                 <a
@@ -736,7 +620,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="border-base-200 col-span-1 flex justify-end gap-3 border-t pt-4 md:col-span-2 lg:col-span-4">
+            <div className="border-base-200 col-span-1 flex justify-end gap-3 border-t pt-4 sm:col-span-2 lg:col-span-4">
               {!isDefaultView && (
                 <button
                   className="btn btn-ghost text-error"
@@ -768,10 +652,10 @@ export default function HomePage() {
         </div>
       ) : (
         <div className="space-y-4">
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+          <div className="xs:gap-4 flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
             <h2
               ref={resultsHeaderRef}
-              className="flex items-center gap-2 text-xl font-bold"
+              className="xs:text-xl flex items-center gap-2 text-lg font-bold"
             >
               {isDefaultView ? (
                 <span className="badge badge-lg badge-outline border-amber-400 font-normal text-amber-400">
@@ -780,7 +664,7 @@ export default function HomePage() {
               ) : (
                 <>
                   {activeSearch.location
-                    ? "📍 附近搜尋結果 (依距離排序)"
+                    ? `📍 附近搜尋結果 (最近 ${displayShops.length} 間)`
                     : `搜尋結果: ${displayShops.length} 筆`}
                 </>
               )}
@@ -832,215 +716,32 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="bg-base-100 border-base-200 overflow-x-auto rounded-lg border shadow">
-            <table className="table-zebra table w-full">
-              <thead className="bg-base-200/50">
-                <tr>
-                  <th
-                    className="hover:bg-base-300 min-w-50 cursor-pointer"
-                    onClick={() => handleSort("name")}
-                    colSpan={2}
-                  >
-                    <div className="flex items-center gap-1">
-                      店名
-                      {sortKey === "name" && (
-                        <span className="text-xs">
-                          {sortOrder === "asc" ? "▲" : "▼"}
-                        </span>
-                      )}
-                    </div>
-                  </th>
-                  <th
-                    className="hover:bg-base-300 cursor-pointer whitespace-nowrap"
-                    onClick={() => handleSort("category")}
-                  >
-                    <div className="flex items-center gap-1">
-                      類別
-                      {sortKey === "category" && (
-                        <span className="text-xs">
-                          {sortOrder === "asc" ? "▲" : "▼"}
-                        </span>
-                      )}
-                    </div>
-                  </th>
-                  {activeSearch.location && (
-                    <th className="whitespace-nowrap">
-                      <div className="flex items-center gap-1">
-                        距離設定位置
-                      </div>
-                    </th>
-                  )}
-                  <th
-                    className="hover:bg-base-300 cursor-pointer whitespace-nowrap"
-                    onClick={() => handleSort("prefecture")}
-                  >
-                    <div className="flex items-center gap-1">
-                      都道府県
-                      {sortKey === "prefecture" && (
-                        <span className="text-xs">
-                          {sortOrder === "asc" ? "▲" : "▼"}
-                        </span>
-                      )}
-                    </div>
-                  </th>
-                  <th
-                    className="hover:bg-base-300 cursor-pointer whitespace-nowrap"
-                    onClick={() => handleSort("city")}
-                  >
-                    <div className="flex items-center gap-1">
-                      市町村区
-                      {sortKey === "city" && (
-                        <span className="text-xs">
-                          {sortOrder === "asc" ? "▲" : "▼"}
-                        </span>
-                      )}
-                    </div>
-                  </th>
-                  <th
-                    className="hover:bg-base-300 cursor-pointer whitespace-nowrap"
-                    onClick={() => handleSort("rating")}
-                  >
-                    <div className="flex items-center gap-1">
-                      Tabelog 評分
-                      {sortKey === "rating" && (
-                        <span className="text-xs">
-                          {sortOrder === "asc" ? "▲" : "▼"}
-                        </span>
-                      )}
-                    </div>
-                  </th>
-                  <th
-                    className="hover:bg-base-300 cursor-pointer whitespace-nowrap"
-                    onClick={() => handleSort("googleMapRating")}
-                  >
-                    <div className="flex items-center gap-1">
-                      Google 評分
-                      {sortKey === "googleMapRating" && (
-                        <span className="text-xs">
-                          {sortOrder === "asc" ? "▲" : "▼"}
-                        </span>
-                      )}
-                    </div>
-                  </th>
-                  <th
-                    className="hover:bg-base-300 cursor-pointer whitespace-nowrap"
-                    onClick={() => handleSort("price")}
-                  >
-                    <div className="flex items-center gap-1">
-                      價格區間
-                      {sortKey === "price" && (
-                        <span className="text-xs">
-                          {sortOrder === "asc" ? "▲" : "▼"}
-                        </span>
-                      )}
-                    </div>
-                  </th>
-                  <th className="whitespace-nowrap">公休日</th>
-                </tr>
-              </thead>
-              <tbody>
-                {currentShops.map(
-                  (shop: IShop & { distance?: number }, idx) => (
-                    <tr key={shop.url + idx} className="hover">
-                      <td>
-                        <ShopThumbnail
-                          src={shop.thumbnailUrl}
-                          alt={shop.name}
-                        />
-                      </td>
-                      <td>
-                        <div className="max-w-48 truncate text-base font-bold">
-                          <a
-                            href={shop.url}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="hover:text-primary hover:underline"
-                          >
-                            {shop.name}
-                          </a>
-                        </div>
-                        {(!shop.isCurrent || shop.tabelogStatus) && (
-                          <div className="flex max-w-48 flex-wrap gap-1">
-                            {!shop.isCurrent && (
-                              <span className="badge badge-neutral badge-soft badge-sm whitespace-nowrap">
-                                曾入選 {shop.awardYear}
-                              </span>
-                            )}
-                            {shop.tabelogStatus && (
-                              <StatusBadge status={shop.tabelogStatus} />
-                            )}
-                          </div>
-                        )}
-                        <a
-                          href={getGoogleMapsLink(shop)}
-                          target="_blank"
-                          rel="noreferrer"
-                          aria-label={`在 Google 地圖開啟 ${shop.name}`}
-                          className="text-base-content/60 hover:text-primary mt-0.5 flex w-fit max-w-48 gap-1 text-xs hover:underline"
-                        >
-                          <IoLocationSharp
-                            aria-hidden
-                            className="mt-0.5 shrink-0"
-                          />
-                          <span>{shop.address}</span>
-                        </a>
-                      </td>
-                      <td>
-                        <span className="badge badge-ghost badge-sm whitespace-nowrap">
-                          {shop.category}
-                        </span>
-                      </td>
-
-                      {/* Distance Column */}
-                      {activeSearch.location && (
-                        <td className="font-mono text-sm whitespace-nowrap">
-                          {shop.distance !== undefined
-                            ? shop.distance < 1
-                              ? `${(shop.distance * 1000).toFixed(0)}m`
-                              : `${shop.distance.toFixed(1)}km`
-                            : "-"}
-                        </td>
-                      )}
-
-                      <td className="whitespace-nowrap">{shop.prefecture}</td>
-                      <td className="whitespace-nowrap">
-                        {shop.city || <NotProvided />}
-                      </td>
-                      <td>
-                        {shop.rating ? (
-                          <StarRating value={shop.rating} />
-                        ) : (
-                          <NotProvided />
-                        )}
-                      </td>
-                      <td>
-                        {shop.googleMapRating ? (
-                          <StarRating value={shop.googleMapRating.toFixed(1)} />
-                        ) : (
-                          <NotProvided />
-                        )}
-                      </td>
-                      <td className="font-mono text-xs whitespace-nowrap">
-                        {shop.price || <NotProvided />}
-                      </td>
-                      <td
-                        className="max-w-28 truncate text-xs"
-                        title={shop.closedDay}
-                      >
-                        {shop.closedDay || <NotProvided />}
-                      </td>
-                    </tr>
-                  )
-                )}
-              </tbody>
-            </table>
-
-            {displayShops.length === 0 && (
-              <div className="text-base-content/50 p-8 text-center">
-                沒有符合條件的店家
+          {displayShops.length === 0 ? (
+            <div className="bg-base-100 border-base-200 text-base-content/70 rounded-lg border p-8 text-center shadow">
+              沒有符合條件的店家
+            </div>
+          ) : (
+            <>
+              <div className="xs:space-y-4 space-y-3 md:hidden">
+                <SortControl
+                  hasDistance={hasDistance}
+                  sortKey={sortKey}
+                  sortOrder={sortOrder}
+                  onSort={handleSort}
+                />
+                <ShopCards shops={currentShops} hasDistance={hasDistance} />
               </div>
-            )}
-          </div>
+              <div className="hidden md:block">
+                <ShopTable
+                  shops={currentShops}
+                  hasDistance={hasDistance}
+                  sortKey={sortKey}
+                  sortOrder={sortOrder}
+                  onSort={handleSort}
+                />
+              </div>
+            </>
+          )}
 
           {/* Pagination */}
           {totalPages > 1 && (
