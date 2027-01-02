@@ -1,3 +1,5 @@
+import { type Place, recallPlace, rememberPlace } from "./place-memory";
+
 const REQUEST_TIMEOUT_MS = 8000;
 
 interface LatLng {
@@ -51,7 +53,7 @@ export interface PlaceSuggestion {
 }
 
 export type GeocodeResult =
-  | { status: "ok"; lat: number; lng: number; address: string }
+  | ({ status: "ok" } & Place)
   | { status: "not_found" }
   | { status: "unavailable" };
 
@@ -94,10 +96,23 @@ function loadGoogleMaps(): Promise<GoogleMaps> {
   return mapsPromise;
 }
 
-/** Resolve a typed address or a chosen suggestion to coordinates. */
-export async function geocode(
-  query: { address: string } | { placeId: string }
-): Promise<GeocodeResult> {
+type GeocodeQuery = { address: string } | { placeId: string };
+
+/**
+ * Resolve a typed address or a chosen suggestion to coordinates. Lookups have a
+ * daily quota, so places found before are answered from this browser.
+ */
+export async function geocode(query: GeocodeQuery): Promise<GeocodeResult> {
+  const key = "placeId" in query ? query.placeId : query.address.trim();
+  const remembered = recallPlace(key);
+  if (remembered) return { status: "ok", ...remembered };
+
+  const result = await requestGeocode(query);
+  if (result.status === "ok") rememberPlace(key, result);
+  return result;
+}
+
+async function requestGeocode(query: GeocodeQuery): Promise<GeocodeResult> {
   try {
     const maps = await loadGoogleMaps();
     const { Geocoder } = await withTimeout(maps.importLibrary("geocoding"));
